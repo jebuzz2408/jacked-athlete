@@ -1,0 +1,3261 @@
+{
+  "sessions": [
+    {
+      "week": 1,
+      "phase": "STRENGTH FOUNDATION",
+      "day": "Monday / Upper strength",
+      "description": "Chest thickness, back density and pressing power.",
+      "exercises": [
+        {
+          "type": "CS",
+          "exercise": "Barbell bench press",
+          "sets": "4",
+          "reps": "4",
+          "target": "300 lb"
+        },
+        {
+          "type": "CH",
+          "exercise": "Incline dumbbell press",
+          "sets": "3",
+          "reps": "8",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Weighted pull-ups",
+          "sets": "3",
+          "reps": "6–8",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Chest-supported row",
+          "sets": "3",
+          "reps": "8–10",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Cable lateral raises",
+          "sets": "3",
+          "reps": "15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Rope triceps extensions",
+          "sets": "2",
+          "reps": "12",
+          "target": "RPE 8"
+        }
+      ],
+      "faith": "Colossians 3:23 | Work wholeheartedly for Christ, not applause.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts."
+    },
+    {
+      "week": 1,
+      "phase": "STRENGTH FOUNDATION",
+      "day": "Tuesday / Lower strength",
+      "description": "Posterior chain, leg strength and explosive power.",
+      "exercises": [
+        {
+          "type": "AP",
+          "exercise": "Box jumps",
+          "sets": "3",
+          "reps": "3",
+          "target": "BW"
+        },
+        {
+          "type": "CS",
+          "exercise": "Barbell squat",
+          "sets": "4",
+          "reps": "4",
+          "target": "275 lb"
+        },
+        {
+          "type": "CS",
+          "exercise": "Conventional deadlift",
+          "sets": "3",
+          "reps": "3",
+          "target": "315 lb"
+        },
+        {
+          "type": "CH",
+          "exercise": "Bulgarian split squat",
+          "sets": "2",
+          "reps": "8/leg",
+          "target": "RPE 7"
+        },
+        {
+          "type": "IH",
+          "exercise": "Seated leg curls",
+          "sets": "3",
+          "reps": "12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Standing calf raises",
+          "sets": "3",
+          "reps": "15",
+          "target": "RPE 8"
+        }
+      ],
+      "faith": "Colossians 3:23 | Work wholeheartedly for Christ, not applause.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts."
+    },
+    {
+      "week": 1,
+      "phase": "STRENGTH FOUNDATION",
+      "day": "Thursday / Push hypertrophy",
+      "description": "Upper chest, capped shoulders and triceps.",
+      "exercises": [
+        {
+          "type": "CH",
+          "exercise": "Incline barbell press",
+          "sets": "3",
+          "reps": "8–10",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Seated dumbbell shoulder press",
+          "sets": "3",
+          "reps": "8–10",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Machine chest press",
+          "sets": "3",
+          "reps": "10–12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Cable chest fly",
+          "sets": "3",
+          "reps": "12–15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Dumbbell lateral raises",
+          "sets": "4",
+          "reps": "12–15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Overhead cable triceps extensions",
+          "sets": "3",
+          "reps": "12–15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Rope pushdowns",
+          "sets": "2",
+          "reps": "15",
+          "target": "RPE 8"
+        }
+      ],
+      "faith": "Colossians 3:23 | Work wholeheartedly for Christ, not applause.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts."
+    },
+    {
+      "week": 1,
+      "phase": "STRENGTH FOUNDATION",
+      "day": "Friday / Pull hypertrophy",
+      "description": "V-taper, back thickness and arm development.",
+      "exercises": [
+        {
+          "type": "CH",
+          "exercise": "Neutral-grip lat pulldown",
+          "sets": "3",
+          "reps": "8–12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "T-bar row",
+          "sets": "3",
+          "reps": "8–10",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Single-arm cable row",
+          "sets": "3",
+          "reps": "12/side",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Straight-arm pulldown",
+          "sets": "2",
+          "reps": "15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Reverse pec deck",
+          "sets": "3",
+          "reps": "15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Incline dumbbell curls",
+          "sets": "3",
+          "reps": "10–12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Hammer curls",
+          "sets": "3",
+          "reps": "12",
+          "target": "RPE 8"
+        }
+      ],
+      "faith": "Colossians 3:23 | Work wholeheartedly for Christ, not applause.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts."
+    },
+    {
+      "week": 1,
+      "phase": "STRENGTH FOUNDATION",
+      "day": "Saturday / Athletic legs",
+      "description": "Muscle development, stability and functional power.",
+      "exercises": [
+        {
+          "type": "AP",
+          "exercise": "Broad jumps",
+          "sets": "3",
+          "reps": "3",
+          "target": "BW"
+        },
+        {
+          "type": "CH",
+          "exercise": "Hack squat",
+          "sets": "3",
+          "reps": "10–12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Romanian deadlift",
+          "sets": "3",
+          "reps": "8–10",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Walking lunges",
+          "sets": "2",
+          "reps": "10/leg",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Lying leg curls",
+          "sets": "3",
+          "reps": "12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Seated calf raises",
+          "sets": "3",
+          "reps": "15–20",
+          "target": "RPE 8"
+        }
+      ],
+      "faith": "Colossians 3:23 | Work wholeheartedly for Christ, not applause.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts.\nGarmin adjustment: If the run is demanding, skip jumps and reduce leg volume or move the session."
+    },
+    {
+      "week": 2,
+      "phase": "MUSCLE DEVELOPMENT",
+      "day": "Monday / Upper strength",
+      "description": "Chest thickness, back density and pressing power.",
+      "exercises": [
+        {
+          "type": "CS",
+          "exercise": "Barbell bench press",
+          "sets": "4",
+          "reps": "4",
+          "target": "305 lb"
+        },
+        {
+          "type": "CH",
+          "exercise": "Incline machine press",
+          "sets": "3",
+          "reps": "8",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Neutral-grip pull-ups",
+          "sets": "3",
+          "reps": "6–8",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Seated cable row",
+          "sets": "3",
+          "reps": "8–10",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Dumbbell lateral raises",
+          "sets": "3",
+          "reps": "15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Straight-bar pushdowns",
+          "sets": "2",
+          "reps": "12",
+          "target": "RPE 8"
+        }
+      ],
+      "faith": "1 Corinthians 6:19-20 | Honor God through stewardship of your body.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts."
+    },
+    {
+      "week": 2,
+      "phase": "MUSCLE DEVELOPMENT",
+      "day": "Tuesday / Lower strength",
+      "description": "Posterior chain, leg strength and explosive power.",
+      "exercises": [
+        {
+          "type": "AP",
+          "exercise": "Broad jumps",
+          "sets": "3",
+          "reps": "3",
+          "target": "BW"
+        },
+        {
+          "type": "CS",
+          "exercise": "Barbell squat",
+          "sets": "4",
+          "reps": "4",
+          "target": "280 lb"
+        },
+        {
+          "type": "CS",
+          "exercise": "Conventional deadlift",
+          "sets": "3",
+          "reps": "3",
+          "target": "320 lb"
+        },
+        {
+          "type": "CH",
+          "exercise": "Reverse lunge",
+          "sets": "2",
+          "reps": "8/leg",
+          "target": "RPE 7"
+        },
+        {
+          "type": "IH",
+          "exercise": "Lying leg curls",
+          "sets": "3",
+          "reps": "12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Leg press calf raises",
+          "sets": "3",
+          "reps": "15",
+          "target": "RPE 8"
+        }
+      ],
+      "faith": "1 Corinthians 6:19-20 | Honor God through stewardship of your body.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts."
+    },
+    {
+      "week": 2,
+      "phase": "MUSCLE DEVELOPMENT",
+      "day": "Thursday / Push hypertrophy",
+      "description": "Upper chest, capped shoulders and triceps.",
+      "exercises": [
+        {
+          "type": "CH",
+          "exercise": "Incline dumbbell press",
+          "sets": "3",
+          "reps": "8–10",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Machine shoulder press",
+          "sets": "3",
+          "reps": "8–10",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Flat dumbbell press",
+          "sets": "3",
+          "reps": "10–12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Pec deck",
+          "sets": "3",
+          "reps": "12–15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Cable lateral raises",
+          "sets": "4",
+          "reps": "12–15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Dumbbell overhead extensions",
+          "sets": "3",
+          "reps": "12–15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "V-bar pushdowns",
+          "sets": "2",
+          "reps": "15",
+          "target": "RPE 8"
+        }
+      ],
+      "faith": "1 Corinthians 6:19-20 | Honor God through stewardship of your body.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts."
+    },
+    {
+      "week": 2,
+      "phase": "MUSCLE DEVELOPMENT",
+      "day": "Friday / Pull hypertrophy",
+      "description": "V-taper, back thickness and arm development.",
+      "exercises": [
+        {
+          "type": "CH",
+          "exercise": "Wide-grip pulldown",
+          "sets": "3",
+          "reps": "8–12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Chest-supported dumbbell row",
+          "sets": "3",
+          "reps": "8–10",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Single-arm dumbbell row",
+          "sets": "3",
+          "reps": "12/side",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Cable pullover",
+          "sets": "2",
+          "reps": "15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Cable rear-delt fly",
+          "sets": "3",
+          "reps": "15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Preacher curls",
+          "sets": "3",
+          "reps": "10–12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Rope hammer curls",
+          "sets": "3",
+          "reps": "12",
+          "target": "RPE 8"
+        }
+      ],
+      "faith": "1 Corinthians 6:19-20 | Honor God through stewardship of your body.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts."
+    },
+    {
+      "week": 2,
+      "phase": "MUSCLE DEVELOPMENT",
+      "day": "Saturday / Athletic legs",
+      "description": "Muscle development, stability and functional power.",
+      "exercises": [
+        {
+          "type": "AP",
+          "exercise": "Box jumps",
+          "sets": "3",
+          "reps": "3",
+          "target": "BW"
+        },
+        {
+          "type": "CH",
+          "exercise": "Leg press",
+          "sets": "3",
+          "reps": "10–12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Dumbbell Romanian deadlift",
+          "sets": "3",
+          "reps": "8–10",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Reverse lunges",
+          "sets": "2",
+          "reps": "10/leg",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Seated leg curls",
+          "sets": "3",
+          "reps": "12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Standing calf raises",
+          "sets": "3",
+          "reps": "15–20",
+          "target": "RPE 8"
+        }
+      ],
+      "faith": "1 Corinthians 6:19-20 | Honor God through stewardship of your body.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts.\nGarmin adjustment: If the run is demanding, skip jumps and reduce leg volume or move the session."
+    },
+    {
+      "week": 3,
+      "phase": "MECHANICAL TENSION",
+      "day": "Monday / Upper strength",
+      "description": "Chest thickness, back density and pressing power.",
+      "exercises": [
+        {
+          "type": "CS",
+          "exercise": "Barbell bench press",
+          "sets": "4",
+          "reps": "4",
+          "target": "310 lb"
+        },
+        {
+          "type": "CH",
+          "exercise": "Low-incline dumbbell press",
+          "sets": "3",
+          "reps": "8",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Lat pulldown",
+          "sets": "3",
+          "reps": "6–8",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Chest-supported T-bar row",
+          "sets": "3",
+          "reps": "8–10",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Machine lateral raises",
+          "sets": "3",
+          "reps": "15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Single-arm pushdowns",
+          "sets": "2",
+          "reps": "12",
+          "target": "RPE 8"
+        }
+      ],
+      "faith": "Hebrews 12:1-2 | Run with perseverance, keeping your eyes on Jesus.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts."
+    },
+    {
+      "week": 3,
+      "phase": "MECHANICAL TENSION",
+      "day": "Tuesday / Lower strength",
+      "description": "Posterior chain, leg strength and explosive power.",
+      "exercises": [
+        {
+          "type": "AP",
+          "exercise": "Low box jumps",
+          "sets": "3",
+          "reps": "3",
+          "target": "BW"
+        },
+        {
+          "type": "CS",
+          "exercise": "Barbell squat",
+          "sets": "4",
+          "reps": "4",
+          "target": "285 lb"
+        },
+        {
+          "type": "CS",
+          "exercise": "Conventional deadlift",
+          "sets": "3",
+          "reps": "3",
+          "target": "325 lb"
+        },
+        {
+          "type": "CH",
+          "exercise": "Step-up",
+          "sets": "2",
+          "reps": "8/leg",
+          "target": "RPE 7"
+        },
+        {
+          "type": "IH",
+          "exercise": "Single-leg curl",
+          "sets": "3",
+          "reps": "12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Seated calf raises",
+          "sets": "3",
+          "reps": "15",
+          "target": "RPE 8"
+        }
+      ],
+      "faith": "Hebrews 12:1-2 | Run with perseverance, keeping your eyes on Jesus.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts."
+    },
+    {
+      "week": 3,
+      "phase": "MECHANICAL TENSION",
+      "day": "Thursday / Push hypertrophy",
+      "description": "Upper chest, capped shoulders and triceps.",
+      "exercises": [
+        {
+          "type": "CH",
+          "exercise": "Incline Smith press",
+          "sets": "3",
+          "reps": "8–10",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Seated barbell press",
+          "sets": "3",
+          "reps": "8–10",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Cable chest press",
+          "sets": "3",
+          "reps": "10–12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Low-to-high cable fly",
+          "sets": "3",
+          "reps": "12–15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Machine lateral raises",
+          "sets": "4",
+          "reps": "12–15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Single-arm overhead cable extensions",
+          "sets": "3",
+          "reps": "12–15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Straight-bar pushdowns",
+          "sets": "2",
+          "reps": "15",
+          "target": "RPE 8"
+        }
+      ],
+      "faith": "Hebrews 12:1-2 | Run with perseverance, keeping your eyes on Jesus.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts."
+    },
+    {
+      "week": 3,
+      "phase": "MECHANICAL TENSION",
+      "day": "Friday / Pull hypertrophy",
+      "description": "V-taper, back thickness and arm development.",
+      "exercises": [
+        {
+          "type": "CH",
+          "exercise": "Underhand pulldown",
+          "sets": "3",
+          "reps": "8–12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Machine row",
+          "sets": "3",
+          "reps": "8–10",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Single-arm machine row",
+          "sets": "3",
+          "reps": "12/side",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Machine pullover",
+          "sets": "2",
+          "reps": "15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Dumbbell rear-delt fly",
+          "sets": "3",
+          "reps": "15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Cable curls",
+          "sets": "3",
+          "reps": "10–12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Cross-body hammer curls",
+          "sets": "3",
+          "reps": "12",
+          "target": "RPE 8"
+        }
+      ],
+      "faith": "Hebrews 12:1-2 | Run with perseverance, keeping your eyes on Jesus.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts."
+    },
+    {
+      "week": 3,
+      "phase": "MECHANICAL TENSION",
+      "day": "Saturday / Athletic legs",
+      "description": "Muscle development, stability and functional power.",
+      "exercises": [
+        {
+          "type": "AP",
+          "exercise": "Low hurdle hops",
+          "sets": "3",
+          "reps": "3",
+          "target": "BW"
+        },
+        {
+          "type": "CH",
+          "exercise": "Belt squat",
+          "sets": "3",
+          "reps": "10–12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Smith Romanian deadlift",
+          "sets": "3",
+          "reps": "8–10",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Split squats",
+          "sets": "2",
+          "reps": "10/leg",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Single-leg curl",
+          "sets": "3",
+          "reps": "12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Leg press calf raises",
+          "sets": "3",
+          "reps": "15–20",
+          "target": "RPE 8"
+        }
+      ],
+      "faith": "Hebrews 12:1-2 | Run with perseverance, keeping your eyes on Jesus.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts.\nGarmin adjustment: If the run is demanding, skip jumps and reduce leg volume or move the session."
+    },
+    {
+      "week": 4,
+      "phase": "DELOAD",
+      "day": "Monday / Upper strength",
+      "description": "Chest thickness, back density and pressing power.",
+      "exercises": [
+        {
+          "type": "CS",
+          "exercise": "Barbell bench press",
+          "sets": "2",
+          "reps": "4",
+          "target": "245 lb"
+        },
+        {
+          "type": "CH",
+          "exercise": "Incline machine press",
+          "sets": "1–2",
+          "reps": "8",
+          "target": "RPE 6"
+        },
+        {
+          "type": "CH",
+          "exercise": "Weighted pull-ups",
+          "sets": "1–2",
+          "reps": "6–8",
+          "target": "RPE 6"
+        },
+        {
+          "type": "CH",
+          "exercise": "Seated cable row",
+          "sets": "1–2",
+          "reps": "8–10",
+          "target": "RPE 6"
+        },
+        {
+          "type": "IH",
+          "exercise": "Cable lateral raises",
+          "sets": "1–2",
+          "reps": "15",
+          "target": "RPE 6"
+        },
+        {
+          "type": "IH",
+          "exercise": "Straight-bar pushdowns",
+          "sets": "1–2",
+          "reps": "12",
+          "target": "RPE 6"
+        }
+      ],
+      "faith": "Mark 6:31 | Make room for rest, as Jesus taught his disciples.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts."
+    },
+    {
+      "week": 4,
+      "phase": "DELOAD",
+      "day": "Tuesday / Lower strength",
+      "description": "Posterior chain, leg strength and explosive power.",
+      "exercises": [
+        {
+          "type": "CS",
+          "exercise": "Barbell squat",
+          "sets": "2",
+          "reps": "4",
+          "target": "225 lb"
+        },
+        {
+          "type": "CS",
+          "exercise": "Conventional deadlift",
+          "sets": "2",
+          "reps": "4",
+          "target": "255 lb"
+        },
+        {
+          "type": "CH",
+          "exercise": "Reverse lunge",
+          "sets": "1–2",
+          "reps": "8/leg",
+          "target": "RPE 6"
+        },
+        {
+          "type": "IH",
+          "exercise": "Seated leg curls",
+          "sets": "1–2",
+          "reps": "12",
+          "target": "RPE 6"
+        },
+        {
+          "type": "IH",
+          "exercise": "Leg press calf raises",
+          "sets": "1–2",
+          "reps": "15",
+          "target": "RPE 6"
+        }
+      ],
+      "faith": "Mark 6:31 | Make room for rest, as Jesus taught his disciples.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts."
+    },
+    {
+      "week": 4,
+      "phase": "DELOAD",
+      "day": "Thursday / Push hypertrophy",
+      "description": "Upper chest, capped shoulders and triceps.",
+      "exercises": [
+        {
+          "type": "CH",
+          "exercise": "Incline barbell press",
+          "sets": "1–2",
+          "reps": "8–10",
+          "target": "RPE 6"
+        },
+        {
+          "type": "CH",
+          "exercise": "Machine shoulder press",
+          "sets": "1–2",
+          "reps": "8–10",
+          "target": "RPE 6"
+        },
+        {
+          "type": "CH",
+          "exercise": "Machine chest press",
+          "sets": "1–2",
+          "reps": "10–12",
+          "target": "RPE 6"
+        },
+        {
+          "type": "IH",
+          "exercise": "Pec deck",
+          "sets": "1–2",
+          "reps": "12–15",
+          "target": "RPE 6"
+        },
+        {
+          "type": "IH",
+          "exercise": "Dumbbell lateral raises",
+          "sets": "1–2",
+          "reps": "12–15",
+          "target": "RPE 6"
+        },
+        {
+          "type": "IH",
+          "exercise": "Dumbbell overhead extensions",
+          "sets": "1–2",
+          "reps": "12–15",
+          "target": "RPE 6"
+        },
+        {
+          "type": "IH",
+          "exercise": "Rope pushdowns",
+          "sets": "1–2",
+          "reps": "15",
+          "target": "RPE 6"
+        }
+      ],
+      "faith": "Mark 6:31 | Make room for rest, as Jesus taught his disciples.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts."
+    },
+    {
+      "week": 4,
+      "phase": "DELOAD",
+      "day": "Friday / Pull hypertrophy",
+      "description": "V-taper, back thickness and arm development.",
+      "exercises": [
+        {
+          "type": "CH",
+          "exercise": "Neutral-grip lat pulldown",
+          "sets": "1–2",
+          "reps": "8–12",
+          "target": "RPE 6"
+        },
+        {
+          "type": "CH",
+          "exercise": "Chest-supported dumbbell row",
+          "sets": "1–2",
+          "reps": "8–10",
+          "target": "RPE 6"
+        },
+        {
+          "type": "CH",
+          "exercise": "Single-arm cable row",
+          "sets": "1–2",
+          "reps": "12/side",
+          "target": "RPE 6"
+        },
+        {
+          "type": "IH",
+          "exercise": "Cable pullover",
+          "sets": "1–2",
+          "reps": "15",
+          "target": "RPE 6"
+        },
+        {
+          "type": "IH",
+          "exercise": "Reverse pec deck",
+          "sets": "1–2",
+          "reps": "15",
+          "target": "RPE 6"
+        },
+        {
+          "type": "IH",
+          "exercise": "Preacher curls",
+          "sets": "1–2",
+          "reps": "10–12",
+          "target": "RPE 6"
+        },
+        {
+          "type": "IH",
+          "exercise": "Hammer curls",
+          "sets": "1–2",
+          "reps": "12",
+          "target": "RPE 6"
+        }
+      ],
+      "faith": "Mark 6:31 | Make room for rest, as Jesus taught his disciples.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts."
+    },
+    {
+      "week": 4,
+      "phase": "DELOAD",
+      "day": "Saturday / Athletic legs",
+      "description": "Muscle development, stability and functional power.",
+      "exercises": [
+        {
+          "type": "CH",
+          "exercise": "Leg press",
+          "sets": "1–2",
+          "reps": "10–12",
+          "target": "RPE 6"
+        },
+        {
+          "type": "CH",
+          "exercise": "Romanian deadlift",
+          "sets": "1–2",
+          "reps": "8–10",
+          "target": "RPE 6"
+        },
+        {
+          "type": "CH",
+          "exercise": "Reverse lunges",
+          "sets": "1–2",
+          "reps": "10/leg",
+          "target": "RPE 6"
+        },
+        {
+          "type": "IH",
+          "exercise": "Lying leg curls",
+          "sets": "1–2",
+          "reps": "12",
+          "target": "RPE 6"
+        },
+        {
+          "type": "IH",
+          "exercise": "Standing calf raises",
+          "sets": "1–2",
+          "reps": "15–20",
+          "target": "RPE 6"
+        }
+      ],
+      "faith": "Mark 6:31 | Make room for rest, as Jesus taught his disciples.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts.\nGarmin adjustment: If the run is demanding, skip jumps and reduce leg volume or move the session."
+    },
+    {
+      "week": 5,
+      "phase": "POWER AND STRENGTH",
+      "day": "Monday / Upper strength",
+      "description": "Chest thickness, back density and pressing power.",
+      "exercises": [
+        {
+          "type": "CS",
+          "exercise": "Barbell bench press",
+          "sets": "4",
+          "reps": "4",
+          "target": "315 lb"
+        },
+        {
+          "type": "CH",
+          "exercise": "Low-incline dumbbell press",
+          "sets": "3",
+          "reps": "8",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Neutral-grip pull-ups",
+          "sets": "3",
+          "reps": "6–8",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Chest-supported T-bar row",
+          "sets": "3",
+          "reps": "8–10",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Dumbbell lateral raises",
+          "sets": "3",
+          "reps": "15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Single-arm pushdowns",
+          "sets": "2",
+          "reps": "12",
+          "target": "RPE 8"
+        }
+      ],
+      "faith": "Philippians 4:13 | Depend on Christ through every circumstance.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts."
+    },
+    {
+      "week": 5,
+      "phase": "POWER AND STRENGTH",
+      "day": "Tuesday / Lower strength",
+      "description": "Posterior chain, leg strength and explosive power.",
+      "exercises": [
+        {
+          "type": "AP",
+          "exercise": "Broad jumps",
+          "sets": "3",
+          "reps": "3",
+          "target": "BW"
+        },
+        {
+          "type": "CS",
+          "exercise": "Barbell squat",
+          "sets": "4",
+          "reps": "4",
+          "target": "290 lb"
+        },
+        {
+          "type": "CS",
+          "exercise": "Conventional deadlift",
+          "sets": "3",
+          "reps": "3",
+          "target": "330 lb"
+        },
+        {
+          "type": "CH",
+          "exercise": "Step-up",
+          "sets": "2",
+          "reps": "8/leg",
+          "target": "RPE 7"
+        },
+        {
+          "type": "IH",
+          "exercise": "Lying leg curls",
+          "sets": "3",
+          "reps": "12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Seated calf raises",
+          "sets": "3",
+          "reps": "15",
+          "target": "RPE 8"
+        }
+      ],
+      "faith": "Philippians 4:13 | Depend on Christ through every circumstance.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts."
+    },
+    {
+      "week": 5,
+      "phase": "POWER AND STRENGTH",
+      "day": "Thursday / Push hypertrophy",
+      "description": "Upper chest, capped shoulders and triceps.",
+      "exercises": [
+        {
+          "type": "CH",
+          "exercise": "Incline dumbbell press",
+          "sets": "3",
+          "reps": "8–10",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Seated barbell press",
+          "sets": "3",
+          "reps": "8–10",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Flat dumbbell press",
+          "sets": "3",
+          "reps": "10–12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Low-to-high cable fly",
+          "sets": "3",
+          "reps": "12–15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Cable lateral raises",
+          "sets": "4",
+          "reps": "12–15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Single-arm overhead cable extensions",
+          "sets": "3",
+          "reps": "12–15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "V-bar pushdowns",
+          "sets": "2",
+          "reps": "15",
+          "target": "RPE 8"
+        }
+      ],
+      "faith": "Philippians 4:13 | Depend on Christ through every circumstance.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts."
+    },
+    {
+      "week": 5,
+      "phase": "POWER AND STRENGTH",
+      "day": "Friday / Pull hypertrophy",
+      "description": "V-taper, back thickness and arm development.",
+      "exercises": [
+        {
+          "type": "CH",
+          "exercise": "Wide-grip pulldown",
+          "sets": "3",
+          "reps": "8–12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Machine row",
+          "sets": "3",
+          "reps": "8–10",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Single-arm dumbbell row",
+          "sets": "3",
+          "reps": "12/side",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Machine pullover",
+          "sets": "2",
+          "reps": "15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Cable rear-delt fly",
+          "sets": "3",
+          "reps": "15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Cable curls",
+          "sets": "3",
+          "reps": "10–12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Rope hammer curls",
+          "sets": "3",
+          "reps": "12",
+          "target": "RPE 8"
+        }
+      ],
+      "faith": "Philippians 4:13 | Depend on Christ through every circumstance.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts."
+    },
+    {
+      "week": 5,
+      "phase": "POWER AND STRENGTH",
+      "day": "Saturday / Athletic legs",
+      "description": "Muscle development, stability and functional power.",
+      "exercises": [
+        {
+          "type": "AP",
+          "exercise": "Box jumps",
+          "sets": "3",
+          "reps": "3",
+          "target": "BW"
+        },
+        {
+          "type": "CH",
+          "exercise": "Belt squat",
+          "sets": "3",
+          "reps": "10–12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Dumbbell Romanian deadlift",
+          "sets": "3",
+          "reps": "8–10",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Split squats",
+          "sets": "2",
+          "reps": "10/leg",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Seated leg curls",
+          "sets": "3",
+          "reps": "12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Leg press calf raises",
+          "sets": "3",
+          "reps": "15–20",
+          "target": "RPE 8"
+        }
+      ],
+      "faith": "Philippians 4:13 | Depend on Christ through every circumstance.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts.\nGarmin adjustment: If the run is demanding, skip jumps and reduce leg volume or move the session."
+    },
+    {
+      "week": 6,
+      "phase": "HYPERTROPHY VOLUME",
+      "day": "Monday / Upper strength",
+      "description": "Chest thickness, back density and pressing power.",
+      "exercises": [
+        {
+          "type": "CS",
+          "exercise": "Barbell bench press",
+          "sets": "4",
+          "reps": "4",
+          "target": "320 lb"
+        },
+        {
+          "type": "CH",
+          "exercise": "Incline dumbbell press",
+          "sets": "3",
+          "reps": "8",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Lat pulldown",
+          "sets": "3",
+          "reps": "6–8",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Chest-supported row",
+          "sets": "3",
+          "reps": "8–10",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Machine lateral raises",
+          "sets": "3",
+          "reps": "15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Rope triceps extensions",
+          "sets": "2",
+          "reps": "12",
+          "target": "RPE 8"
+        }
+      ],
+      "faith": "Galatians 6:9 | Stay faithful when progress feels slow.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts."
+    },
+    {
+      "week": 6,
+      "phase": "HYPERTROPHY VOLUME",
+      "day": "Tuesday / Lower strength",
+      "description": "Posterior chain, leg strength and explosive power.",
+      "exercises": [
+        {
+          "type": "AP",
+          "exercise": "Low box jumps",
+          "sets": "3",
+          "reps": "3",
+          "target": "BW"
+        },
+        {
+          "type": "CS",
+          "exercise": "Barbell squat",
+          "sets": "4",
+          "reps": "4",
+          "target": "295 lb"
+        },
+        {
+          "type": "CS",
+          "exercise": "Conventional deadlift",
+          "sets": "3",
+          "reps": "3",
+          "target": "335 lb"
+        },
+        {
+          "type": "CH",
+          "exercise": "Bulgarian split squat",
+          "sets": "2",
+          "reps": "8/leg",
+          "target": "RPE 7"
+        },
+        {
+          "type": "IH",
+          "exercise": "Single-leg curl",
+          "sets": "3",
+          "reps": "12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Standing calf raises",
+          "sets": "3",
+          "reps": "15",
+          "target": "RPE 8"
+        }
+      ],
+      "faith": "Galatians 6:9 | Stay faithful when progress feels slow.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts."
+    },
+    {
+      "week": 6,
+      "phase": "HYPERTROPHY VOLUME",
+      "day": "Thursday / Push hypertrophy",
+      "description": "Upper chest, capped shoulders and triceps.",
+      "exercises": [
+        {
+          "type": "CH",
+          "exercise": "Incline Smith press",
+          "sets": "3",
+          "reps": "8–10",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Seated dumbbell shoulder press",
+          "sets": "3",
+          "reps": "8–10",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Cable chest press",
+          "sets": "3",
+          "reps": "10–12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Cable chest fly",
+          "sets": "3",
+          "reps": "12–15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Machine lateral raises",
+          "sets": "4",
+          "reps": "12–15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Overhead cable triceps extensions",
+          "sets": "3",
+          "reps": "12–15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Straight-bar pushdowns",
+          "sets": "2",
+          "reps": "15",
+          "target": "RPE 8"
+        }
+      ],
+      "faith": "Galatians 6:9 | Stay faithful when progress feels slow.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts."
+    },
+    {
+      "week": 6,
+      "phase": "HYPERTROPHY VOLUME",
+      "day": "Friday / Pull hypertrophy",
+      "description": "V-taper, back thickness and arm development.",
+      "exercises": [
+        {
+          "type": "CH",
+          "exercise": "Underhand pulldown",
+          "sets": "3",
+          "reps": "8–12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "T-bar row",
+          "sets": "3",
+          "reps": "8–10",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Single-arm machine row",
+          "sets": "3",
+          "reps": "12/side",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Straight-arm pulldown",
+          "sets": "2",
+          "reps": "15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Dumbbell rear-delt fly",
+          "sets": "3",
+          "reps": "15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Incline dumbbell curls",
+          "sets": "3",
+          "reps": "10–12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Cross-body hammer curls",
+          "sets": "3",
+          "reps": "12",
+          "target": "RPE 8"
+        }
+      ],
+      "faith": "Galatians 6:9 | Stay faithful when progress feels slow.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts."
+    },
+    {
+      "week": 6,
+      "phase": "HYPERTROPHY VOLUME",
+      "day": "Saturday / Athletic legs",
+      "description": "Muscle development, stability and functional power.",
+      "exercises": [
+        {
+          "type": "AP",
+          "exercise": "Low hurdle hops",
+          "sets": "3",
+          "reps": "3",
+          "target": "BW"
+        },
+        {
+          "type": "CH",
+          "exercise": "Hack squat",
+          "sets": "3",
+          "reps": "10–12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Smith Romanian deadlift",
+          "sets": "3",
+          "reps": "8–10",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Walking lunges",
+          "sets": "2",
+          "reps": "10/leg",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Single-leg curl",
+          "sets": "3",
+          "reps": "12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Seated calf raises",
+          "sets": "3",
+          "reps": "15–20",
+          "target": "RPE 8"
+        }
+      ],
+      "faith": "Galatians 6:9 | Stay faithful when progress feels slow.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts.\nGarmin adjustment: If the run is demanding, skip jumps and reduce leg volume or move the session."
+    },
+    {
+      "week": 7,
+      "phase": "UNILATERAL DEVELOPMENT",
+      "day": "Monday / Upper strength",
+      "description": "Chest thickness, back density and pressing power.",
+      "exercises": [
+        {
+          "type": "CS",
+          "exercise": "Barbell bench press",
+          "sets": "4",
+          "reps": "4",
+          "target": "325 lb"
+        },
+        {
+          "type": "CH",
+          "exercise": "Low-incline dumbbell press",
+          "sets": "3",
+          "reps": "8",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Weighted pull-ups",
+          "sets": "3",
+          "reps": "6–8",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Chest-supported T-bar row",
+          "sets": "3",
+          "reps": "8–10",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Cable lateral raises",
+          "sets": "3",
+          "reps": "15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Single-arm pushdowns",
+          "sets": "2",
+          "reps": "12",
+          "target": "RPE 8"
+        }
+      ],
+      "faith": "2 Timothy 1:7 | Practice courage, love and self-discipline.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts."
+    },
+    {
+      "week": 7,
+      "phase": "UNILATERAL DEVELOPMENT",
+      "day": "Tuesday / Lower strength",
+      "description": "Posterior chain, leg strength and explosive power.",
+      "exercises": [
+        {
+          "type": "AP",
+          "exercise": "Box jumps",
+          "sets": "3",
+          "reps": "3",
+          "target": "BW"
+        },
+        {
+          "type": "CS",
+          "exercise": "Barbell squat",
+          "sets": "4",
+          "reps": "4",
+          "target": "300 lb"
+        },
+        {
+          "type": "CS",
+          "exercise": "Conventional deadlift",
+          "sets": "3",
+          "reps": "3",
+          "target": "340 lb"
+        },
+        {
+          "type": "CH",
+          "exercise": "Step-up",
+          "sets": "2",
+          "reps": "8/leg",
+          "target": "RPE 7"
+        },
+        {
+          "type": "IH",
+          "exercise": "Seated leg curls",
+          "sets": "3",
+          "reps": "12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Seated calf raises",
+          "sets": "3",
+          "reps": "15",
+          "target": "RPE 8"
+        }
+      ],
+      "faith": "2 Timothy 1:7 | Practice courage, love and self-discipline.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts."
+    },
+    {
+      "week": 7,
+      "phase": "UNILATERAL DEVELOPMENT",
+      "day": "Thursday / Push hypertrophy",
+      "description": "Upper chest, capped shoulders and triceps.",
+      "exercises": [
+        {
+          "type": "CH",
+          "exercise": "Incline barbell press",
+          "sets": "3",
+          "reps": "8–10",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Seated barbell press",
+          "sets": "3",
+          "reps": "8–10",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Machine chest press",
+          "sets": "3",
+          "reps": "10–12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Low-to-high cable fly",
+          "sets": "3",
+          "reps": "12–15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Dumbbell lateral raises",
+          "sets": "4",
+          "reps": "12–15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Single-arm overhead cable extensions",
+          "sets": "3",
+          "reps": "12–15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Rope pushdowns",
+          "sets": "2",
+          "reps": "15",
+          "target": "RPE 8"
+        }
+      ],
+      "faith": "2 Timothy 1:7 | Practice courage, love and self-discipline.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts."
+    },
+    {
+      "week": 7,
+      "phase": "UNILATERAL DEVELOPMENT",
+      "day": "Friday / Pull hypertrophy",
+      "description": "V-taper, back thickness and arm development.",
+      "exercises": [
+        {
+          "type": "CH",
+          "exercise": "Neutral-grip lat pulldown",
+          "sets": "3",
+          "reps": "8–12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Machine row",
+          "sets": "3",
+          "reps": "8–10",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Single-arm cable row",
+          "sets": "3",
+          "reps": "12/side",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Machine pullover",
+          "sets": "2",
+          "reps": "15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Reverse pec deck",
+          "sets": "3",
+          "reps": "15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Cable curls",
+          "sets": "3",
+          "reps": "10–12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Hammer curls",
+          "sets": "3",
+          "reps": "12",
+          "target": "RPE 8"
+        }
+      ],
+      "faith": "2 Timothy 1:7 | Practice courage, love and self-discipline.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts."
+    },
+    {
+      "week": 7,
+      "phase": "UNILATERAL DEVELOPMENT",
+      "day": "Saturday / Athletic legs",
+      "description": "Muscle development, stability and functional power.",
+      "exercises": [
+        {
+          "type": "AP",
+          "exercise": "Broad jumps",
+          "sets": "3",
+          "reps": "3",
+          "target": "BW"
+        },
+        {
+          "type": "CH",
+          "exercise": "Belt squat",
+          "sets": "3",
+          "reps": "10–12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Romanian deadlift",
+          "sets": "3",
+          "reps": "8–10",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Split squats",
+          "sets": "2",
+          "reps": "10/leg",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Lying leg curls",
+          "sets": "3",
+          "reps": "12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Leg press calf raises",
+          "sets": "3",
+          "reps": "15–20",
+          "target": "RPE 8"
+        }
+      ],
+      "faith": "2 Timothy 1:7 | Practice courage, love and self-discipline.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts.\nGarmin adjustment: If the run is demanding, skip jumps and reduce leg volume or move the session."
+    },
+    {
+      "week": 8,
+      "phase": "DELOAD",
+      "day": "Monday / Upper strength",
+      "description": "Chest thickness, back density and pressing power.",
+      "exercises": [
+        {
+          "type": "CS",
+          "exercise": "Barbell bench press",
+          "sets": "2",
+          "reps": "4",
+          "target": "255 lb"
+        },
+        {
+          "type": "CH",
+          "exercise": "Incline dumbbell press",
+          "sets": "1–2",
+          "reps": "8",
+          "target": "RPE 6"
+        },
+        {
+          "type": "CH",
+          "exercise": "Neutral-grip pull-ups",
+          "sets": "1–2",
+          "reps": "6–8",
+          "target": "RPE 6"
+        },
+        {
+          "type": "CH",
+          "exercise": "Chest-supported row",
+          "sets": "1–2",
+          "reps": "8–10",
+          "target": "RPE 6"
+        },
+        {
+          "type": "IH",
+          "exercise": "Dumbbell lateral raises",
+          "sets": "1–2",
+          "reps": "15",
+          "target": "RPE 6"
+        },
+        {
+          "type": "IH",
+          "exercise": "Rope triceps extensions",
+          "sets": "1–2",
+          "reps": "12",
+          "target": "RPE 6"
+        }
+      ],
+      "faith": "Matthew 11:28-30 | Find rest in Christ rather than proving your worth.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts."
+    },
+    {
+      "week": 8,
+      "phase": "DELOAD",
+      "day": "Tuesday / Lower strength",
+      "description": "Posterior chain, leg strength and explosive power.",
+      "exercises": [
+        {
+          "type": "CS",
+          "exercise": "Barbell squat",
+          "sets": "2",
+          "reps": "4",
+          "target": "235 lb"
+        },
+        {
+          "type": "CS",
+          "exercise": "Conventional deadlift",
+          "sets": "2",
+          "reps": "4",
+          "target": "270 lb"
+        },
+        {
+          "type": "CH",
+          "exercise": "Bulgarian split squat",
+          "sets": "1–2",
+          "reps": "8/leg",
+          "target": "RPE 6"
+        },
+        {
+          "type": "IH",
+          "exercise": "Lying leg curls",
+          "sets": "1–2",
+          "reps": "12",
+          "target": "RPE 6"
+        },
+        {
+          "type": "IH",
+          "exercise": "Standing calf raises",
+          "sets": "1–2",
+          "reps": "15",
+          "target": "RPE 6"
+        }
+      ],
+      "faith": "Matthew 11:28-30 | Find rest in Christ rather than proving your worth.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts."
+    },
+    {
+      "week": 8,
+      "phase": "DELOAD",
+      "day": "Thursday / Push hypertrophy",
+      "description": "Upper chest, capped shoulders and triceps.",
+      "exercises": [
+        {
+          "type": "CH",
+          "exercise": "Incline dumbbell press",
+          "sets": "1–2",
+          "reps": "8–10",
+          "target": "RPE 6"
+        },
+        {
+          "type": "CH",
+          "exercise": "Seated dumbbell shoulder press",
+          "sets": "1–2",
+          "reps": "8–10",
+          "target": "RPE 6"
+        },
+        {
+          "type": "CH",
+          "exercise": "Flat dumbbell press",
+          "sets": "1–2",
+          "reps": "10–12",
+          "target": "RPE 6"
+        },
+        {
+          "type": "IH",
+          "exercise": "Cable chest fly",
+          "sets": "1–2",
+          "reps": "12–15",
+          "target": "RPE 6"
+        },
+        {
+          "type": "IH",
+          "exercise": "Cable lateral raises",
+          "sets": "1–2",
+          "reps": "12–15",
+          "target": "RPE 6"
+        },
+        {
+          "type": "IH",
+          "exercise": "Overhead cable triceps extensions",
+          "sets": "1–2",
+          "reps": "12–15",
+          "target": "RPE 6"
+        },
+        {
+          "type": "IH",
+          "exercise": "V-bar pushdowns",
+          "sets": "1–2",
+          "reps": "15",
+          "target": "RPE 6"
+        }
+      ],
+      "faith": "Matthew 11:28-30 | Find rest in Christ rather than proving your worth.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts."
+    },
+    {
+      "week": 8,
+      "phase": "DELOAD",
+      "day": "Friday / Pull hypertrophy",
+      "description": "V-taper, back thickness and arm development.",
+      "exercises": [
+        {
+          "type": "CH",
+          "exercise": "Wide-grip pulldown",
+          "sets": "1–2",
+          "reps": "8–12",
+          "target": "RPE 6"
+        },
+        {
+          "type": "CH",
+          "exercise": "T-bar row",
+          "sets": "1–2",
+          "reps": "8–10",
+          "target": "RPE 6"
+        },
+        {
+          "type": "CH",
+          "exercise": "Single-arm dumbbell row",
+          "sets": "1–2",
+          "reps": "12/side",
+          "target": "RPE 6"
+        },
+        {
+          "type": "IH",
+          "exercise": "Straight-arm pulldown",
+          "sets": "1–2",
+          "reps": "15",
+          "target": "RPE 6"
+        },
+        {
+          "type": "IH",
+          "exercise": "Cable rear-delt fly",
+          "sets": "1–2",
+          "reps": "15",
+          "target": "RPE 6"
+        },
+        {
+          "type": "IH",
+          "exercise": "Incline dumbbell curls",
+          "sets": "1–2",
+          "reps": "10–12",
+          "target": "RPE 6"
+        },
+        {
+          "type": "IH",
+          "exercise": "Rope hammer curls",
+          "sets": "1–2",
+          "reps": "12",
+          "target": "RPE 6"
+        }
+      ],
+      "faith": "Matthew 11:28-30 | Find rest in Christ rather than proving your worth.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts."
+    },
+    {
+      "week": 8,
+      "phase": "DELOAD",
+      "day": "Saturday / Athletic legs",
+      "description": "Muscle development, stability and functional power.",
+      "exercises": [
+        {
+          "type": "CH",
+          "exercise": "Hack squat",
+          "sets": "1–2",
+          "reps": "10–12",
+          "target": "RPE 6"
+        },
+        {
+          "type": "CH",
+          "exercise": "Dumbbell Romanian deadlift",
+          "sets": "1–2",
+          "reps": "8–10",
+          "target": "RPE 6"
+        },
+        {
+          "type": "CH",
+          "exercise": "Walking lunges",
+          "sets": "1–2",
+          "reps": "10/leg",
+          "target": "RPE 6"
+        },
+        {
+          "type": "IH",
+          "exercise": "Seated leg curls",
+          "sets": "1–2",
+          "reps": "12",
+          "target": "RPE 6"
+        },
+        {
+          "type": "IH",
+          "exercise": "Seated calf raises",
+          "sets": "1–2",
+          "reps": "15–20",
+          "target": "RPE 6"
+        }
+      ],
+      "faith": "Matthew 11:28-30 | Find rest in Christ rather than proving your worth.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts.\nGarmin adjustment: If the run is demanding, skip jumps and reduce leg volume or move the session."
+    },
+    {
+      "week": 9,
+      "phase": "STRENGTH INTENSIFICATION",
+      "day": "Monday / Upper strength",
+      "description": "Chest thickness, back density and pressing power.",
+      "exercises": [
+        {
+          "type": "CS",
+          "exercise": "Barbell bench press",
+          "sets": "4",
+          "reps": "4",
+          "target": "330 lb"
+        },
+        {
+          "type": "CH",
+          "exercise": "Incline machine press",
+          "sets": "3",
+          "reps": "8",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Lat pulldown",
+          "sets": "3",
+          "reps": "6–8",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Seated cable row",
+          "sets": "3",
+          "reps": "8–10",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Machine lateral raises",
+          "sets": "3",
+          "reps": "15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Straight-bar pushdowns",
+          "sets": "2",
+          "reps": "12",
+          "target": "RPE 8"
+        }
+      ],
+      "faith": "James 1:2-4 | Let trials develop perseverance and maturity.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts."
+    },
+    {
+      "week": 9,
+      "phase": "STRENGTH INTENSIFICATION",
+      "day": "Tuesday / Lower strength",
+      "description": "Posterior chain, leg strength and explosive power.",
+      "exercises": [
+        {
+          "type": "AP",
+          "exercise": "Low box jumps",
+          "sets": "3",
+          "reps": "3",
+          "target": "BW"
+        },
+        {
+          "type": "CS",
+          "exercise": "Barbell squat",
+          "sets": "4",
+          "reps": "4",
+          "target": "305 lb"
+        },
+        {
+          "type": "CS",
+          "exercise": "Conventional deadlift",
+          "sets": "3",
+          "reps": "3",
+          "target": "345 lb"
+        },
+        {
+          "type": "CH",
+          "exercise": "Reverse lunge",
+          "sets": "2",
+          "reps": "8/leg",
+          "target": "RPE 7"
+        },
+        {
+          "type": "IH",
+          "exercise": "Single-leg curl",
+          "sets": "3",
+          "reps": "12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Leg press calf raises",
+          "sets": "3",
+          "reps": "15",
+          "target": "RPE 8"
+        }
+      ],
+      "faith": "James 1:2-4 | Let trials develop perseverance and maturity.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts."
+    },
+    {
+      "week": 9,
+      "phase": "STRENGTH INTENSIFICATION",
+      "day": "Thursday / Push hypertrophy",
+      "description": "Upper chest, capped shoulders and triceps.",
+      "exercises": [
+        {
+          "type": "CH",
+          "exercise": "Incline Smith press",
+          "sets": "3",
+          "reps": "8–10",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Machine shoulder press",
+          "sets": "3",
+          "reps": "8–10",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Cable chest press",
+          "sets": "3",
+          "reps": "10–12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Pec deck",
+          "sets": "3",
+          "reps": "12–15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Machine lateral raises",
+          "sets": "4",
+          "reps": "12–15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Dumbbell overhead extensions",
+          "sets": "3",
+          "reps": "12–15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Straight-bar pushdowns",
+          "sets": "2",
+          "reps": "15",
+          "target": "RPE 8"
+        }
+      ],
+      "faith": "James 1:2-4 | Let trials develop perseverance and maturity.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts."
+    },
+    {
+      "week": 9,
+      "phase": "STRENGTH INTENSIFICATION",
+      "day": "Friday / Pull hypertrophy",
+      "description": "V-taper, back thickness and arm development.",
+      "exercises": [
+        {
+          "type": "CH",
+          "exercise": "Underhand pulldown",
+          "sets": "3",
+          "reps": "8–12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Chest-supported dumbbell row",
+          "sets": "3",
+          "reps": "8–10",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Single-arm machine row",
+          "sets": "3",
+          "reps": "12/side",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Cable pullover",
+          "sets": "2",
+          "reps": "15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Dumbbell rear-delt fly",
+          "sets": "3",
+          "reps": "15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Preacher curls",
+          "sets": "3",
+          "reps": "10–12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Cross-body hammer curls",
+          "sets": "3",
+          "reps": "12",
+          "target": "RPE 8"
+        }
+      ],
+      "faith": "James 1:2-4 | Let trials develop perseverance and maturity.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts."
+    },
+    {
+      "week": 9,
+      "phase": "STRENGTH INTENSIFICATION",
+      "day": "Saturday / Athletic legs",
+      "description": "Muscle development, stability and functional power.",
+      "exercises": [
+        {
+          "type": "AP",
+          "exercise": "Low hurdle hops",
+          "sets": "3",
+          "reps": "3",
+          "target": "BW"
+        },
+        {
+          "type": "CH",
+          "exercise": "Leg press",
+          "sets": "3",
+          "reps": "10–12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Smith Romanian deadlift",
+          "sets": "3",
+          "reps": "8–10",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Reverse lunges",
+          "sets": "2",
+          "reps": "10/leg",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Single-leg curl",
+          "sets": "3",
+          "reps": "12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Standing calf raises",
+          "sets": "3",
+          "reps": "15–20",
+          "target": "RPE 8"
+        }
+      ],
+      "faith": "James 1:2-4 | Let trials develop perseverance and maturity.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts.\nGarmin adjustment: If the run is demanding, skip jumps and reduce leg volume or move the session."
+    },
+    {
+      "week": 10,
+      "phase": "ATHLETIC HYPERTROPHY",
+      "day": "Monday / Upper strength",
+      "description": "Chest thickness, back density and pressing power.",
+      "exercises": [
+        {
+          "type": "CS",
+          "exercise": "Barbell bench press",
+          "sets": "4",
+          "reps": "4",
+          "target": "335 lb"
+        },
+        {
+          "type": "CH",
+          "exercise": "Incline dumbbell press",
+          "sets": "3",
+          "reps": "8",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Weighted pull-ups",
+          "sets": "3",
+          "reps": "6–8",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Chest-supported row",
+          "sets": "3",
+          "reps": "8–10",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Cable lateral raises",
+          "sets": "3",
+          "reps": "15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Rope triceps extensions",
+          "sets": "2",
+          "reps": "12",
+          "target": "RPE 8"
+        }
+      ],
+      "faith": "Romans 12:1 | Offer your life to God as an act of worship.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts."
+    },
+    {
+      "week": 10,
+      "phase": "ATHLETIC HYPERTROPHY",
+      "day": "Tuesday / Lower strength",
+      "description": "Posterior chain, leg strength and explosive power.",
+      "exercises": [
+        {
+          "type": "AP",
+          "exercise": "Box jumps",
+          "sets": "3",
+          "reps": "3",
+          "target": "BW"
+        },
+        {
+          "type": "CS",
+          "exercise": "Barbell squat",
+          "sets": "4",
+          "reps": "4",
+          "target": "310 lb"
+        },
+        {
+          "type": "CS",
+          "exercise": "Conventional deadlift",
+          "sets": "3",
+          "reps": "3",
+          "target": "350 lb"
+        },
+        {
+          "type": "CH",
+          "exercise": "Bulgarian split squat",
+          "sets": "2",
+          "reps": "8/leg",
+          "target": "RPE 7"
+        },
+        {
+          "type": "IH",
+          "exercise": "Seated leg curls",
+          "sets": "3",
+          "reps": "12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Standing calf raises",
+          "sets": "3",
+          "reps": "15",
+          "target": "RPE 8"
+        }
+      ],
+      "faith": "Romans 12:1 | Offer your life to God as an act of worship.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts."
+    },
+    {
+      "week": 10,
+      "phase": "ATHLETIC HYPERTROPHY",
+      "day": "Thursday / Push hypertrophy",
+      "description": "Upper chest, capped shoulders and triceps.",
+      "exercises": [
+        {
+          "type": "CH",
+          "exercise": "Incline barbell press",
+          "sets": "3",
+          "reps": "8–10",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Seated dumbbell shoulder press",
+          "sets": "3",
+          "reps": "8–10",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Machine chest press",
+          "sets": "3",
+          "reps": "10–12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Cable chest fly",
+          "sets": "3",
+          "reps": "12–15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Dumbbell lateral raises",
+          "sets": "4",
+          "reps": "12–15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Overhead cable triceps extensions",
+          "sets": "3",
+          "reps": "12–15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Rope pushdowns",
+          "sets": "2",
+          "reps": "15",
+          "target": "RPE 8"
+        }
+      ],
+      "faith": "Romans 12:1 | Offer your life to God as an act of worship.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts."
+    },
+    {
+      "week": 10,
+      "phase": "ATHLETIC HYPERTROPHY",
+      "day": "Friday / Pull hypertrophy",
+      "description": "V-taper, back thickness and arm development.",
+      "exercises": [
+        {
+          "type": "CH",
+          "exercise": "Neutral-grip lat pulldown",
+          "sets": "3",
+          "reps": "8–12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "T-bar row",
+          "sets": "3",
+          "reps": "8–10",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Single-arm cable row",
+          "sets": "3",
+          "reps": "12/side",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Straight-arm pulldown",
+          "sets": "2",
+          "reps": "15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Reverse pec deck",
+          "sets": "3",
+          "reps": "15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Incline dumbbell curls",
+          "sets": "3",
+          "reps": "10–12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Hammer curls",
+          "sets": "3",
+          "reps": "12",
+          "target": "RPE 8"
+        }
+      ],
+      "faith": "Romans 12:1 | Offer your life to God as an act of worship.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts."
+    },
+    {
+      "week": 10,
+      "phase": "ATHLETIC HYPERTROPHY",
+      "day": "Saturday / Athletic legs",
+      "description": "Muscle development, stability and functional power.",
+      "exercises": [
+        {
+          "type": "AP",
+          "exercise": "Broad jumps",
+          "sets": "3",
+          "reps": "3",
+          "target": "BW"
+        },
+        {
+          "type": "CH",
+          "exercise": "Hack squat",
+          "sets": "3",
+          "reps": "10–12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Romanian deadlift",
+          "sets": "3",
+          "reps": "8–10",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Walking lunges",
+          "sets": "2",
+          "reps": "10/leg",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Lying leg curls",
+          "sets": "3",
+          "reps": "12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Seated calf raises",
+          "sets": "3",
+          "reps": "15–20",
+          "target": "RPE 8"
+        }
+      ],
+      "faith": "Romans 12:1 | Offer your life to God as an act of worship.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts.\nGarmin adjustment: If the run is demanding, skip jumps and reduce leg volume or move the session."
+    },
+    {
+      "week": 11,
+      "phase": "PEAK TRAINING",
+      "day": "Monday / Upper strength",
+      "description": "Chest thickness, back density and pressing power.",
+      "exercises": [
+        {
+          "type": "CS",
+          "exercise": "Barbell bench press",
+          "sets": "4",
+          "reps": "4",
+          "target": "340 lb"
+        },
+        {
+          "type": "CH",
+          "exercise": "Incline machine press",
+          "sets": "3",
+          "reps": "8",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Neutral-grip pull-ups",
+          "sets": "3",
+          "reps": "6–8",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Seated cable row",
+          "sets": "3",
+          "reps": "8–10",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Dumbbell lateral raises",
+          "sets": "3",
+          "reps": "15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Straight-bar pushdowns",
+          "sets": "2",
+          "reps": "12",
+          "target": "RPE 8"
+        }
+      ],
+      "faith": "1 Corinthians 9:24-27 | Train with purpose and exercise self-control.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts."
+    },
+    {
+      "week": 11,
+      "phase": "PEAK TRAINING",
+      "day": "Tuesday / Lower strength",
+      "description": "Posterior chain, leg strength and explosive power.",
+      "exercises": [
+        {
+          "type": "AP",
+          "exercise": "Broad jumps",
+          "sets": "3",
+          "reps": "3",
+          "target": "BW"
+        },
+        {
+          "type": "CS",
+          "exercise": "Barbell squat",
+          "sets": "4",
+          "reps": "4",
+          "target": "315 lb"
+        },
+        {
+          "type": "CS",
+          "exercise": "Conventional deadlift",
+          "sets": "3",
+          "reps": "3",
+          "target": "355 lb"
+        },
+        {
+          "type": "CH",
+          "exercise": "Reverse lunge",
+          "sets": "2",
+          "reps": "8/leg",
+          "target": "RPE 7"
+        },
+        {
+          "type": "IH",
+          "exercise": "Lying leg curls",
+          "sets": "3",
+          "reps": "12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Leg press calf raises",
+          "sets": "3",
+          "reps": "15",
+          "target": "RPE 8"
+        }
+      ],
+      "faith": "1 Corinthians 9:24-27 | Train with purpose and exercise self-control.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts."
+    },
+    {
+      "week": 11,
+      "phase": "PEAK TRAINING",
+      "day": "Thursday / Push hypertrophy",
+      "description": "Upper chest, capped shoulders and triceps.",
+      "exercises": [
+        {
+          "type": "CH",
+          "exercise": "Incline dumbbell press",
+          "sets": "3",
+          "reps": "8–10",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Machine shoulder press",
+          "sets": "3",
+          "reps": "8–10",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Flat dumbbell press",
+          "sets": "3",
+          "reps": "10–12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Pec deck",
+          "sets": "3",
+          "reps": "12–15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Cable lateral raises",
+          "sets": "4",
+          "reps": "12–15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Dumbbell overhead extensions",
+          "sets": "3",
+          "reps": "12–15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "V-bar pushdowns",
+          "sets": "2",
+          "reps": "15",
+          "target": "RPE 8"
+        }
+      ],
+      "faith": "1 Corinthians 9:24-27 | Train with purpose and exercise self-control.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts."
+    },
+    {
+      "week": 11,
+      "phase": "PEAK TRAINING",
+      "day": "Friday / Pull hypertrophy",
+      "description": "V-taper, back thickness and arm development.",
+      "exercises": [
+        {
+          "type": "CH",
+          "exercise": "Wide-grip pulldown",
+          "sets": "3",
+          "reps": "8–12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Chest-supported dumbbell row",
+          "sets": "3",
+          "reps": "8–10",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Single-arm dumbbell row",
+          "sets": "3",
+          "reps": "12/side",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Cable pullover",
+          "sets": "2",
+          "reps": "15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Cable rear-delt fly",
+          "sets": "3",
+          "reps": "15",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Preacher curls",
+          "sets": "3",
+          "reps": "10–12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Rope hammer curls",
+          "sets": "3",
+          "reps": "12",
+          "target": "RPE 8"
+        }
+      ],
+      "faith": "1 Corinthians 9:24-27 | Train with purpose and exercise self-control.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts."
+    },
+    {
+      "week": 11,
+      "phase": "PEAK TRAINING",
+      "day": "Saturday / Athletic legs",
+      "description": "Muscle development, stability and functional power.",
+      "exercises": [
+        {
+          "type": "AP",
+          "exercise": "Box jumps",
+          "sets": "3",
+          "reps": "3",
+          "target": "BW"
+        },
+        {
+          "type": "CH",
+          "exercise": "Leg press",
+          "sets": "3",
+          "reps": "10–12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Dumbbell Romanian deadlift",
+          "sets": "3",
+          "reps": "8–10",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Reverse lunges",
+          "sets": "2",
+          "reps": "10/leg",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Seated leg curls",
+          "sets": "3",
+          "reps": "12",
+          "target": "RPE 8"
+        },
+        {
+          "type": "IH",
+          "exercise": "Standing calf raises",
+          "sets": "3",
+          "reps": "15–20",
+          "target": "RPE 8"
+        }
+      ],
+      "faith": "1 Corinthians 9:24-27 | Train with purpose and exercise self-control.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts.\nGarmin adjustment: If the run is demanding, skip jumps and reduce leg volume or move the session."
+    },
+    {
+      "week": 12,
+      "phase": "REASSESSMENT",
+      "day": "Monday / Upper strength",
+      "description": "Chest thickness, back density and pressing power.",
+      "exercises": [
+        {
+          "type": "CS",
+          "exercise": "Barbell bench press",
+          "sets": "1",
+          "reps": "3–5",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Low-incline dumbbell press",
+          "sets": "1–2",
+          "reps": "8",
+          "target": "RPE 7"
+        },
+        {
+          "type": "CH",
+          "exercise": "Lat pulldown",
+          "sets": "1–2",
+          "reps": "6–8",
+          "target": "RPE 7"
+        },
+        {
+          "type": "CH",
+          "exercise": "Chest-supported T-bar row",
+          "sets": "1–2",
+          "reps": "8–10",
+          "target": "RPE 7"
+        },
+        {
+          "type": "IH",
+          "exercise": "Machine lateral raises",
+          "sets": "1–2",
+          "reps": "15",
+          "target": "RPE 7"
+        },
+        {
+          "type": "IH",
+          "exercise": "Single-arm pushdowns",
+          "sets": "1–2",
+          "reps": "12",
+          "target": "RPE 7"
+        }
+      ],
+      "faith": "2 Corinthians 12:9 | Remember that Christ's grace is sufficient in weakness.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts.\nReassessment: use a familiar load for 3–5 clean reps, stopping with about 2 reps left. No forced max;\nreduce or skip deadlift testing if squat fatigue is high."
+    },
+    {
+      "week": 12,
+      "phase": "REASSESSMENT",
+      "day": "Tuesday / Lower strength",
+      "description": "Posterior chain, leg strength and explosive power.",
+      "exercises": [
+        {
+          "type": "CS",
+          "exercise": "Barbell squat",
+          "sets": "1",
+          "reps": "3–5",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CS",
+          "exercise": "Conventional deadlift",
+          "sets": "1",
+          "reps": "3–5",
+          "target": "RPE 8"
+        },
+        {
+          "type": "CH",
+          "exercise": "Step-up",
+          "sets": "1–2",
+          "reps": "8/leg",
+          "target": "RPE 7"
+        },
+        {
+          "type": "IH",
+          "exercise": "Single-leg curl",
+          "sets": "1–2",
+          "reps": "12",
+          "target": "RPE 7"
+        },
+        {
+          "type": "IH",
+          "exercise": "Seated calf raises",
+          "sets": "1–2",
+          "reps": "15",
+          "target": "RPE 7"
+        }
+      ],
+      "faith": "2 Corinthians 12:9 | Remember that Christ's grace is sufficient in weakness.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts.\nReassessment: use a familiar load for 3–5 clean reps, stopping with about 2 reps left. No forced max;\nreduce or skip deadlift testing if squat fatigue is high."
+    },
+    {
+      "week": 12,
+      "phase": "REASSESSMENT",
+      "day": "Thursday / Push hypertrophy",
+      "description": "Upper chest, capped shoulders and triceps.",
+      "exercises": [
+        {
+          "type": "CH",
+          "exercise": "Incline Smith press",
+          "sets": "1–2",
+          "reps": "8–10",
+          "target": "RPE 7"
+        },
+        {
+          "type": "CH",
+          "exercise": "Seated barbell press",
+          "sets": "1–2",
+          "reps": "8–10",
+          "target": "RPE 7"
+        },
+        {
+          "type": "CH",
+          "exercise": "Cable chest press",
+          "sets": "1–2",
+          "reps": "10–12",
+          "target": "RPE 7"
+        },
+        {
+          "type": "IH",
+          "exercise": "Low-to-high cable fly",
+          "sets": "1–2",
+          "reps": "12–15",
+          "target": "RPE 7"
+        },
+        {
+          "type": "IH",
+          "exercise": "Machine lateral raises",
+          "sets": "1–2",
+          "reps": "12–15",
+          "target": "RPE 7"
+        },
+        {
+          "type": "IH",
+          "exercise": "Single-arm overhead cable extensions",
+          "sets": "1–2",
+          "reps": "12–15",
+          "target": "RPE 7"
+        },
+        {
+          "type": "IH",
+          "exercise": "Straight-bar pushdowns",
+          "sets": "1–2",
+          "reps": "15",
+          "target": "RPE 7"
+        }
+      ],
+      "faith": "2 Corinthians 12:9 | Remember that Christ's grace is sufficient in weakness.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts.\nReassessment: use a familiar load for 3–5 clean reps, stopping with about 2 reps left. No forced max;\nreduce or skip deadlift testing if squat fatigue is high."
+    },
+    {
+      "week": 12,
+      "phase": "REASSESSMENT",
+      "day": "Friday / Pull hypertrophy",
+      "description": "V-taper, back thickness and arm development.",
+      "exercises": [
+        {
+          "type": "CH",
+          "exercise": "Underhand pulldown",
+          "sets": "1–2",
+          "reps": "8–12",
+          "target": "RPE 7"
+        },
+        {
+          "type": "CH",
+          "exercise": "Machine row",
+          "sets": "1–2",
+          "reps": "8–10",
+          "target": "RPE 7"
+        },
+        {
+          "type": "CH",
+          "exercise": "Single-arm machine row",
+          "sets": "1–2",
+          "reps": "12/side",
+          "target": "RPE 7"
+        },
+        {
+          "type": "IH",
+          "exercise": "Machine pullover",
+          "sets": "1–2",
+          "reps": "15",
+          "target": "RPE 7"
+        },
+        {
+          "type": "IH",
+          "exercise": "Dumbbell rear-delt fly",
+          "sets": "1–2",
+          "reps": "15",
+          "target": "RPE 7"
+        },
+        {
+          "type": "IH",
+          "exercise": "Cable curls",
+          "sets": "1–2",
+          "reps": "10–12",
+          "target": "RPE 7"
+        },
+        {
+          "type": "IH",
+          "exercise": "Cross-body hammer curls",
+          "sets": "1–2",
+          "reps": "12",
+          "target": "RPE 7"
+        }
+      ],
+      "faith": "2 Corinthians 12:9 | Remember that Christ's grace is sufficient in weakness.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts.\nReassessment: use a familiar load for 3–5 clean reps, stopping with about 2 reps left. No forced max;\nreduce or skip deadlift testing if squat fatigue is high."
+    },
+    {
+      "week": 12,
+      "phase": "REASSESSMENT",
+      "day": "Saturday / Athletic legs",
+      "description": "Muscle development, stability and functional power.",
+      "exercises": [
+        {
+          "type": "CH",
+          "exercise": "Belt squat",
+          "sets": "1–2",
+          "reps": "10–12",
+          "target": "RPE 7"
+        },
+        {
+          "type": "CH",
+          "exercise": "Smith Romanian deadlift",
+          "sets": "1–2",
+          "reps": "8–10",
+          "target": "RPE 7"
+        },
+        {
+          "type": "CH",
+          "exercise": "Split squats",
+          "sets": "1–2",
+          "reps": "10/leg",
+          "target": "RPE 7"
+        },
+        {
+          "type": "IH",
+          "exercise": "Single-leg curl",
+          "sets": "1–2",
+          "reps": "12",
+          "target": "RPE 7"
+        },
+        {
+          "type": "IH",
+          "exercise": "Leg press calf raises",
+          "sets": "1–2",
+          "reps": "15–20",
+          "target": "RPE 7"
+        }
+      ],
+      "faith": "2 Corinthians 12:9 | Remember that Christ's grace is sufficient in weakness.",
+      "notes": "Rest: CS 2–4 min | CH 60–120 sec | IH 45–60 sec | AP 90–120 sec.\nLog loads and reps. Stop jumps when landings or power deteriorate. Use controlled lowering on strength\nand hypertrophy lifts. Cut accessory sets rather than rushing heavy lifts.\nGarmin adjustment: If the run is demanding, skip jumps and reduce leg volume or move the session.\nReassessment: use a familiar load for 3–5 clean reps, stopping with about 2 reps left. No forced max;\nreduce or skip deadlift testing if squat fatigue is high."
+    }
+  ],
+  "overview": [
+    "JACKED / ATHLETE 3.0\n\nPROGRAM OVERVIEW\n\n\nALPHA PERFORMANCE\n\nStrength. Physique. Endurance. | Structured variation edition\n\nOriginal STNDRD-inspired hybrid program. Keep the big three consistent while rotating accessory\n\nmovements. Target 45–50 minutes per lifting session, three runs weekly and 10 minutes of daily mobility.\n\n Lift                                    Current                               Estimated 1RM\n\n Bench                                   365 x 2                               389 lb\n\n Squat                                   315 x 5                               368 lb\n\n Deadlift                                385 x 2                               411 lb\n\nEstimated using Epley; not tested maximums. Long-term goals: 405 lb x 5 on each lift, sub-25-minute 5K,\n\n17% body fat and a muscular, balanced athletic physique. These are not guaranteed 12-week outcomes.\n\n Code                                    Category                              Rest\n\n CS                                      Compound strength                     2–4 min\n\n CH                                      Compound hypertrophy                  60–120 sec\n\n IH                                      Isolation hypertrophy                 45–60 sec\n\n AP                                      Athletic performance                  90–120 sec\n\n MR                                      Mobility / recovery                   As needed\n\nRPE 8 = about 2 reps left; RPE 7 = about 3. Compounds: 1–3 reps in reserve; isolation: 0–2. Control\n\nlowering for 2–3 seconds on lifting reps, not jumps. Warm up and ramp up before heavy lifts.\n\n\n\n\nCHRIST FIRST / TRAIN WITH PURPOSE / RECOVERY GUIDE: PAGE 64\n\n\n\nALPHA PERFORMANCE / STRENGTH • PHYSIQUE • ENDURANCE                                                        01\n",
+    "JACKED / ATHLETE 3.0\n\nWEEKLY STRUCTURE\n\n\nTRAINING SCHEDULE\n\n Day                                      Morning                                Afternoon\n\n Monday                                   Easy run                               Upper strength\n\n Tuesday                                  Mobility                               Lower strength\n\n Wednesday                                Garmin run                             Recovery\n\n Thursday                                 Mobility                               Push hypertrophy\n\n Friday                                   Optional easy walk                     Pull hypertrophy\n\n Saturday                                 Garmin run                             Athletic legs\n\n Sunday                                   Rest                                   Rest\n\nFollow Garmin for running intensity and adjust the days if needed. Separate hard running and heavy legs;\n\nomit jumps and reduce or move leg work after a demanding Saturday run. Keep the first weeks\n\nconservative. Superset compatible accessories or cut accessory sets to fit the time limit.\n\nStrength progression (lb)\n\n Week                             Bench                        Squat                         Deadlift\n\n 1                                300                          275                           315\n\n 2                                305                          280                           320\n\n 3                                310                          285                           325\n\n 4 / Deload                       245                          225                           255\n\n 5                                315                          290                           330\n\n 6                                320                          295                           335\n\n 7                                325                          300                           340\n\n 8 / Deload                       255                          235                           270\n\n 9                                330                          305                           345\n\n\n\n\nCHRIST FIRST / TRAIN WITH PURPOSE / RECOVERY GUIDE: PAGE 64\n\n\n\nALPHA PERFORMANCE / STRENGTH • PHYSIQUE • ENDURANCE                                                        02\n",
+    "JACKED / ATHLETE 3.0\n\nPROGRESSION / CONTINUED\n\n\nSTRENGTH TARGETS\n\n Week                             Bench                       Squat                        Deadlift\n\n 10                               335                         310                          350\n\n 11                               340                         315                          355\n\n 12                               Reassess                    Reassess                     Reassess\n\nNormal: bench/squat 4 x 4; deadlift 3 x 3. Deload: all three 2 x 4, accessories 1–2 sets at RPE 6, skip\n\njumps. Week 12: controlled rep test, not a mandatory max; reduce accessories. Advance only with sound\n\ntechnique and about 2 reps in reserve; repeat or reduce loads otherwise.\n\nJUMP TO YOUR TRAINING WEEK\n\n\n  WEEK 01 >                     WEEK 02 >                     WEEK 03 >                     WEEK 04 >\n\n\n\n  WEEK 05 >                     WEEK 06 >                     WEEK 07 >                     WEEK 08 >\n\n\n\n  WEEK 09 >                     WEEK 10 >                     WEEK 11 >                     WEEK 12 >\n\n\n\n\nCHRIST FIRST / TRAIN WITH PURPOSE / RECOVERY GUIDE: PAGE 64\n\n\n\nALPHA PERFORMANCE / STRENGTH • PHYSIQUE • ENDURANCE                                                       03\n"
+  ],
+  "recovery": [
+    "CHRIST FIRST\nFAITH / MOBILITY / RECOVERY\n\n\n\n\n 01 / Christ-centered training\n Your identity is in Jesus Christ, not your physique, performance or personal records. Train to steward the body God has\n given you, serve others and develop discipline. Rest is part of stewardship, not a failure of commitment.\n\n Daily rhythm\n Before training                       Pray for humility, wisdom and discipline. Set one intention for the session.\n\n During training                       Choose sound technique over ego. Respect pain and fatigue; encourage others.\n\n After training                        Thank God for the ability to move. Record one lesson and one act of gratitude.\n\n\n A prayer for the athlete\n Lord Jesus, thank You for the strength and opportunity to train. Help me honor You through discipline, humility and wise\n recovery. Keep my identity rooted in You, not in what I lift or how I look. Give me patience to grow and strength to serve\n others. Amen.\n\n Weekly spiritual focus\n Read the passage printed on each training day in context. The short lines are reflections, not Bible quotations. On\n Sunday, make time for worship, family, rest and reflection.\n\n\n\n\nJACKED ATHLETE / CHRIST-CENTERED EDITION                                                                                      64\n",
+    "CHRIST FIRST\nFAITH / MOBILITY / RECOVERY\n\n\n\n\n 02 / Daily mobility | 10 minutes\n Move slowly through a comfortable, controlled range. Do not force end range or push through sharp pain, numbness or\n tingling. Use this as a daily practice, not a test.\n\n Movement / time                     Execution\n\n Ankle knee-to-wall / 1 min          30 sec each side; heel down, knee tracks over toes.\n\n 90/90 hip switches / 2 min          Alternate sides slowly; use hands for support as needed.\n\n Adductor rock-back / 1 min          30 sec each side; hips back, spine neutral.\n\n Half-kneeling hip flexor / 1 min    30 sec each side; gently tuck pelvis and squeeze glute.\n\n Cat-cow / 1 min                     Slowly alternate spinal flexion and extension.\n\n Open book / 1 min                   30 sec each side; rotate upper back with knees supported.\n\n Wall slides / 1 min                 Keep ribs down; slide arms upward without forcing shoulders.\n\n Wrist circles / 1 min               Gentle circles and flexion/extension, both wrists.\n\n Supported deep squat / 1 min        Hold support, breathe, use a pain-free depth.\n\n Before lifting, add 3–5 minutes of easy movement and progressive warm-up sets. Before running, use dynamic ankle,\n hip and leg movements; save longer static holds for afterward.\n\n\n\n\nJACKED ATHLETE / CHRIST-CENTERED EDITION                                                                               65\n",
+    "CHRIST FIRST\nFAITH / MOBILITY / RECOVERY\n\n\n\n\n 03 / Targeted recovery\n Training day                         Post-session mobility (5–8 min)\n\n Monday / Upper                       Doorway pec stretch, lat stretch, thoracic rotations, wrist mobility.\n\n Tuesday / Lower                      Calf stretch, hip flexor stretch, hamstring stretch, 90/90 hips.\n\n Wednesday / Run                      Easy walk 5 min; calves, hips and gentle ankle mobility.\n\n Thursday / Push                      Pec stretch, wall slides, gentle triceps stretch.\n\n Friday / Pull                        Lat stretch, open books, forearm stretches.\n\n Saturday / Legs + run                Easy walk, calves, adductors, hip flexors. Reduce leg work if run was demanding.\n\n Sunday / Rest                        Optional easy walk and daily mobility; no required intense training.\n\n For static stretches, hold 20–30 seconds per side, repeat once if comfortable. For rotations and slides, perform 6–10\n controlled reps. These are optional additions to the daily routine; avoid turning recovery into another hard workout.\n\n Recovery fundamentals\n Aim for 7–9 hours of sleep, adequate fluids and sufficient food and protein. Keep easy days easy. If soreness, sleep\n disruption or declining performance persists, reduce accessory volume or take an extra rest day. Seek medical\n assessment for persistent pain or loss of motion.\n\n\n\n\nJACKED ATHLETE / CHRIST-CENTERED EDITION                                                                                 66\n",
+    "CHRIST FIRST\nFAITH / MOBILITY / RECOVERY\n\n\n\n\n 04 / Weekly recovery and faith check-in\n Repeat this check-in each week. Track comfortable range of motion, not maximum flexibility.\n\n Check                                 Reflection\n\n Ankle / squat                         Can I squat to my usual comfortable depth with heels down?\n\n Hip / hinge                           Can I hinge without pain or compensating through my back?\n\n Shoulder / upper back                 Can I reach overhead comfortably without excessive rib flare?\n\n Recovery                              How are sleep, soreness, energy and running effort trending?\n\n Faith                                 How did my training reflect humility, gratitude and service?\n\n\n Adjust before pushing harder\n If movement is restricted by fatigue, reduce load or range temporarily and reassess. Do not force a painful joint. Maintain\n the original deload weeks and use the Garmin schedule as a guide rather than adding missed workouts on top of hard\n sessions.\n\n Sunday reflection: What am I grateful for? Where did I put performance above purpose? How can I serve someone this\n coming week?\n\n\n\n\nJACKED ATHLETE / CHRIST-CENTERED EDITION                                                                                   67\n"
+  ]
+}
