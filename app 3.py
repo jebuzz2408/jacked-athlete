@@ -312,3 +312,41 @@ with st.sidebar.expander("Athlete Intelligence"):
 
         except Exception:
             st.error("Garmin synchronization failed.")
+
+# GARMIN DATA STRUCTURE INSPECTOR
+
+def inspect_garmin_fields(data, depth=0):
+    if depth >= 5:
+        return type(data).__name__
+
+    if isinstance(data, dict):
+        return {
+            key: inspect_garmin_fields(value, depth + 1)
+            for key, value in data.items()
+        }
+
+    if isinstance(data, list):
+        return [
+            inspect_garmin_fields(data[0], depth + 1)
+        ] if data else []
+
+    return type(data).__name__
+
+
+with st.sidebar.expander("Garmin Data Inspector"):
+    garmin_data = st.session_state.get("garmin_data", {})
+
+    if garmin_data:
+        selected_service = st.selectbox(
+            "Select Garmin Service",
+            list(garmin_data.keys())
+        )
+
+        st.json(
+            inspect_garmin_fields(
+                garmin_data[selected_service]
+            )
+        )
+
+    else:
+        st.info("Sync Garmin Data first.")
