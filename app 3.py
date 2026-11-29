@@ -3,7 +3,7 @@ import requests
 import json, csv, io, base64, html
 import streamlit.components.v1 as components
 from pathlib import Path
-from datetime import date
+from datetime import date, timedelta
 import streamlit as st
 
 ROOT=Path(__file__).resolve().parent
@@ -198,3 +198,117 @@ with st.sidebar.expander("Garmin Connect"):
 
         except Exception:
             st.error("Check Garmin secrets and network connection.")
+
+# GARMIN ATHLETE INTELLIGENCE
+
+def garmin_access_token():
+    response = requests.post(
+        GARMIN_BASE + "/personalapitoken-service/personal-api/personal-api-key/token",
+        headers={
+            "Authorization": f"ApiKey {st.secrets['garmin']['api_key']}"
+        },
+        timeout=30
+    )
+    response.raise_for_status()
+
+    try:
+        data = response.json()
+        if isinstance(data, dict):
+            token = (
+                data.get("access_token")
+                or data.get("accessToken")
+                or data.get("token")
+            )
+        elif isinstance(data, str):
+            token = data
+        else:
+            token = None
+    except ValueError:
+        token = response.text.strip()
+
+    if not token:
+        raise ValueError("Garmin token unavailable")
+
+    return token
+
+
+def garmin_get(token, endpoint, params=None):
+    response = requests.get(
+        GARMIN_BASE + endpoint,
+        headers={
+            "Authorization": f"Bearer {token}",
+            "Accept": "application/json"
+        },
+        params=params,
+        timeout=30
+    )
+    response.raise_for_status()
+    return response.json()
+
+
+with st.sidebar.expander("Athlete Intelligence"):
+    st.caption("GARMIN PERFORMANCE SYNC")
+
+    if st.button("Sync Garmin Data"):
+        today = date.today().isoformat()
+        week_ago = (date.today() - timedelta(days=6)).isoformat()
+
+        endpoints = {
+            "Sleep": (
+                "/sleep-service/sleep/dailySleep",
+                {"date": today}
+            ),
+            "Heart Rate": (
+                "/wellness-service/wellness/dailyHeartRate",
+                {"date": today}
+            ),
+            "HRV": (
+                f"/hrv-service/hrv/{today}",
+                None
+            ),
+            "Body Battery": (
+                "/wellness-service/wellness/bodyBattery/reports/daily",
+                {
+                    "startDate": today,
+                    "endDate": today,
+                    "chunks": 24
+                }
+            ),
+            "VO2 Max": (
+                f"/metrics-service/metrics/maxmet/daily/{week_ago}/{today}",
+                None
+            ),
+            "Activities": (
+                "/activitylist-service/activities/search/activities",
+                {"start": 0, "limit": 10}
+            )
+        }
+
+        try:
+            token = garmin_access_token()
+            synced_data = {}
+
+            for name, (endpoint, params) in endpoints.items():
+                try:
+                    synced_data[name] = garmin_get(
+                        token, endpoint, params
+                    )
+                    st.success(f"{name}: Connected")
+
+                except requests.HTTPError as error:
+                    st.warning(
+                        f"{name}: HTTP {error.response.status_code}"
+                    )
+
+                except Exception:
+                    st.warning(f"{name}: Data unavailable")
+
+            st.session_state["garmin_data"] = synced_data
+
+            st.info(
+                f"{len(synced_data)} of {len(endpoints)} "
+                "Garmin services connected."
+            )
+
+        except Exception:
+            st.error("Garmin synchronization failed.")
