@@ -1,3 +1,5 @@
+import streamlit as st
+import requests
 import json, csv, io, base64, html
 import streamlit.components.v1 as components
 from pathlib import Path
@@ -151,3 +153,48 @@ else:
         for row in read(name,fields):
             writer.writerow({k:json.dumps(v) if isinstance(v,(dict,list)) else v for k,v in row.items()})
         st.download_button('Download '+name,out.getvalue(),name+'.csv','text/csv')
+
+# GARMIN CONNECT INTEGRATION
+GARMIN_BASE = "https://personal.connectapi.garmin.com"
+
+with st.sidebar.expander("Garmin Connect"):
+    if st.button("Test Garmin Connection"):
+        try:
+            api_key = st.secrets["garmin"]["api_key"]
+
+            response = requests.post(
+                GARMIN_BASE + "/personalapitoken-service/personal-api/personal-api-key/token",
+                headers={"Authorization": f"ApiKey {api_key}"},
+                timeout=30
+            )
+
+            if response.status_code == 200:
+                token = response.text.strip()
+
+                try:
+                    data = response.json()
+                    if isinstance(data, dict):
+                        token = data.get("access_token") or data.get("accessToken") or data.get("token") or ""
+                    elif isinstance(data, str):
+                        token = data
+                except ValueError:
+                    pass
+
+                if token:
+                    result = requests.get(
+                        GARMIN_BASE + "/userprofile-service/userprofile/settings",
+                        headers={"Authorization": f"Bearer {token}"},
+                        timeout=30
+                    )
+
+                    if result.status_code == 200:
+                        st.success("Garmin connected successfully!")
+                    else:
+                        st.error(f"Data access: HTTP {result.status_code}")
+                else:
+                    st.error("Access token not found.")
+            else:
+                st.error(f"Authentication: HTTP {response.status_code}")
+
+        except Exception:
+            st.error("Check Garmin secrets and network connection.")
