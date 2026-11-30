@@ -1,4 +1,4 @@
-import json, csv, io, base64, html
+import json, csv, io, base64, html, time
 import streamlit.components.v1 as components
 from pathlib import Path
 from datetime import date
@@ -238,18 +238,43 @@ elif nav=='Lift':
     hero(f'WEEK {week:02d} / TRAINING',day,'Execute every set with purpose.'); st.write(s['description']); st.info(s['faith'])
     old=read('workouts','date,done,logs,notes',{'week':week,'day':day}); old=tuple(old[0][k] for k in ['date','done','logs','notes']) if old else (str(date.today()),False,{},''); logs=old[2] or {}; key=f'{week}-{day}'
     labels={'CS':'Compound strength','CH':'Compound hypertrophy','IH':'Isolation hypertrophy','AP':'Athletic performance','MR':'Mobility / recovery'}
-    with st.expander('Rest timer'):
-        components.html("""<style>body{margin:0}button,select{font:700 14px system-ui;padding:9px;border-radius:8px;border:1px solid #52687b;background:#24384b;color:white}button{background:#ff862c;color:#101010}#clock{font-weight:900!important;font-variant-numeric:tabular-nums;text-shadow:0 0 18px #ff862c55}#clock.done{color:#86efac!important}@media(prefers-reduced-motion:no-preference){#clock.done{animation:finish .6s ease-out}@keyframes finish{from{transform:scale(.9);opacity:.5}to{transform:none;opacity:1}}}</style><div style='font:16px system-ui;color:white;background:linear-gradient(145deg,#2a4053,#101925);padding:14px;border:1px solid #52687b;border-radius:12px'><select id='duration'><option value='60'>60 sec</option><option value='90'>90 sec</option><option value='120'>2 min</option><option value='180'>3 min</option><option value='240'>4 min</option></select> <button id='start'>Start</button> <button id='reset'>Reset</button><div id='clock' style='font-size:32px;color:#ff862c;margin-top:8px'>01:00</div></div><script>let end=0,t;const d=document.getElementById('duration'),c=document.getElementById('clock');function show(n){c.textContent=String(Math.floor(n/60)).padStart(2,'0')+':'+String(n%60).padStart(2,'0')}function reset(){clearInterval(t);c.classList.remove('done');show(+d.value)}d.onchange=reset;document.getElementById('reset').onclick=reset;document.getElementById('start').onclick=()=>{clearInterval(t);c.classList.remove('done');end=Date.now()+1000*+d.value;function tick(){let n=Math.max(0,Math.ceil((end-Date.now())/1000));show(n);if(!n){clearInterval(t);c.textContent='REST COMPLETE';c.classList.add('done')}}tick();t=setInterval(tick,200)};</script>""",height=150)
-        st.caption('Timer resets when the page reloads.')
-    with st.form('lift-'+key):
-        d=st.date_input('Date',date.fromisoformat(old[0]),key='date-'+key); new={}
-        for i,e in enumerate(s['exercises']):
-            st.markdown(f'<div class="ja-exercise"><div class="ja-index">{i+1:02d}</div><div><small>{esc(labels[e["type"]])}</small><h3>{esc(e["exercise"])}</h3><p>{esc(e["sets"])} SETS × {esc(e["reps"])} REPS · TARGET {esc(e["target"])}</p></div></div>',unsafe_allow_html=True)
-            new[str(i)]=st.text_area('Set log (weight × reps @ RPE)',str(logs.get(str(i),'') or ''),key=key+str(i),placeholder='Set 1: 300 × 4 @ 8\nSet 2: 300 × 4 @ 8',height=100)
-        notes=st.text_area('Session notes',old[3] or '',key='notes-'+key); done=st.checkbox('Session completed',bool(old[1]),key='done-'+key); save=st.form_submit_button('Save workout')
+    rest_seconds={'CS':120,'CH':60,'IH':60,'AP':45,'MR':0}
+    timer_key='rest-'+key
+    def start_rest(exercise, seconds):
+        st.session_state[timer_key]={'exercise':exercise,'seconds':seconds,'end':time.time()+seconds}
+    def log_set(i, exercise, seconds):
+        field=key+str(i)
+        existing=st.session_state.get(field,'') or ''
+        entry=st.session_state.get('entry-'+field,'').strip()
+        if not entry:
+            st.session_state['rest-error-'+key]='Enter weight and reps before logging a set.'
+            return
+        st.session_state[field]=(existing.rstrip()+'\n' if existing.strip() else '')+entry
+        st.session_state['entry-'+field]=''
+        st.session_state.pop('rest-error-'+key,None)
+        start_rest(exercise,seconds)
+    timer=st.session_state.get(timer_key)
+    if timer:
+        remaining=max(0,timer['end']-time.time())
+        timer_html="""<style>body{margin:0;font:700 15px system-ui;color:white}.panel{background:linear-gradient(145deg,#24384b,#101925);border:1px solid #8b9baa;border-bottom:3px solid #ff862c;border-radius:4px 18px;padding:15px;text-align:center}.clock{font-size:48px;font-weight:900;color:#ff862c;font-variant-numeric:tabular-nums}.track{height:7px;background:#344454;border-radius:8px;overflow:hidden}#bar{height:100%;background:#ff862c;transition:width .2s}</style><div class="panel"><div>TACTICAL REST / __EXERCISE__</div><div id="clock" class="clock" role="timer"></div><div class="track"><div id="bar"></div></div><div id="status">RECOVER FOR THE NEXT SET</div></div><script>const end=Date.now()+__REMAINING__*1000,total=__TOTAL__;function tick(){const n=Math.max(0,Math.ceil((end-Date.now())/1000));document.getElementById('clock').textContent=String(Math.floor(n/60)).padStart(2,'0')+':'+String(n%60).padStart(2,'0');document.getElementById('bar').style.width=(100*n/Math.max(1,total))+'%';if(!n){document.getElementById('status').textContent='REST COMPLETE / READY';document.getElementById('clock').style.color='#86efac';}}tick();setInterval(tick,200);</script>"""
+        components.html(timer_html.replace('__EXERCISE__',esc(timer['exercise'])).replace('__REMAINING__',str(remaining)).replace('__TOTAL__',str(timer['seconds'])),height=170)
+        st.button('Skip / clear rest',key='clear-'+key,on_click=lambda:st.session_state.pop(timer_key,None))
+    else:
+        st.caption('AUTO REST • CS 2:00 / CH & IH 1:00 / AP 0:45')
+    if st.session_state.get('rest-error-'+key): st.warning(st.session_state['rest-error-'+key])
+    d=st.date_input('Date',date.fromisoformat(old[0]),key='date-'+key); new={}
+    for i,e in enumerate(s['exercises']):
+        seconds=rest_seconds[e['type']]; field=key+str(i)
+        st.markdown(f'<div class="ja-exercise"><div class="ja-index">{i+1:02d}</div><div><small>{esc(labels[e["type"]])} · REST {seconds//60}:{seconds%60:02d}</small><h3>{esc(e["exercise"])}</h3><p>{esc(e["sets"])} SETS × {esc(e["reps"])} REPS · TARGET {esc(e["target"])}</p></div></div>',unsafe_allow_html=True)
+        if field not in st.session_state: st.session_state[field]=str(logs.get(str(i),'') or '')
+        st.text_input('Completed set (weight × reps @ RPE)',key='entry-'+field,placeholder='300 × 4 @ 8')
+        st.button('LOG SET + START REST',key='log-'+field,on_click=log_set,args=(i,e['exercise'],seconds),use_container_width=True)
+        new[str(i)]=st.text_area('Set history (editable)',key=field,height=100)
+    notes=st.text_area('Session notes',old[3] or '',key='notes-'+key); done=st.checkbox('Session completed',bool(old[1]),key='done-'+key); save=st.button('Save workout',type='primary')
     if save:
         write('workouts',dict(week=week,day=day,date=str(d),done=done,logs=new,notes=notes),'user_id,week,day'); st.success('Workout saved')
-    st.write(s['notes'])
+    st.caption('Log sets to start rest; save workout to persist your entries. Take extra recovery if needed, especially before heavy or explosive sets.')
+    st.write('\n'.join(line for line in s['notes'].splitlines() if not line.startswith('Rest:')))
 elif nav=='Running':
     hero('ENDURANCE / ROAD TO SUB-25','BUILD YOUR ENGINE.','Running log and pace tracking.'); st.caption('Manual run log. Imported Garmin activities are available in the Garmin tab.')
     section('01 / Log your mission')
