@@ -7,7 +7,7 @@ import streamlit as st
 ROOT=Path(__file__).resolve().parent
 P=json.loads((ROOT/'program.json').read_text(encoding='utf-8'))
 from supabase import create_client
-st.set_page_config(page_title='Jacked Athlete | Christ First',page_icon='✝️',layout='wide')
+st.set_page_config(page_title='Jacked Athlete | Christ First',page_icon=str(__import__('pathlib').Path(__file__).with_name('ja_icon.png')),layout='wide')
 
 st.markdown('<style>\n.stApp{background:#0b1017;color:#f5f5f5} [data-testid="stHeader"]{background:#0b1017e8} [data-testid="stSidebar"]{background:#131e2a} .block-container{max-width:1000px;padding-top:3.5rem;padding-bottom:4rem} h1,h2,h3{letter-spacing:.025em;color:#f5f5f5} [data-testid="stMetric"]{background:#172330;border:1px solid #304153;border-left:4px solid #ff862c;padding:14px;border-radius:14px} .stButton button,.stFormSubmitButton button,.stDownloadButton button{border-radius:12px;min-height:46px;font-weight:700} .stButton button[kind="primary"],.stFormSubmitButton button{background:#ff862c;color:#101010;border:0} [data-testid="stForm"]{background:#131e2a;border:1px solid #304153;border-radius:16px;padding:16px} .ja-hero{background-size:cover;background-position:center;min-height:220px;border-radius:18px;padding:24px;display:flex;flex-direction:column;justify-content:center;border:1px solid #304153} .ja-kicker{color:#ff862c;font-size:12px;font-weight:800;letter-spacing:2px} .ja-title{font-size:clamp(24px,5vw,42px);font-weight:900;line-height:1.1;max-width:65%;color:white} .ja-sub{color:#d6e2ef;font-size:14px;max-width:65%} .ja-brand{font-size:25px;font-weight:900;line-height:1.1;color:white} .ja-card{background:#172330;border:1px solid #304153;border-radius:14px;padding:16px;margin:8px 0} [data-testid="stExpander"]{border:1px solid #304153;border-radius:12px} @media(max-width:600px){.block-container{padding-left:1rem;padding-right:1rem}.ja-hero{min-height:190px;padding:16px;background-position:65% center}.ja-title{max-width:70%}}\n</style>',unsafe_allow_html=True)
 st.markdown('<style>[data-testid="stRadio"] label p,[data-testid="stWidgetLabel"] p,[data-testid="stMetricLabel"] p,[data-testid="stMetricValue"]{color:#f5f5f5!important}</style>',unsafe_allow_html=True)
@@ -28,6 +28,8 @@ st.markdown('<style>\n:root{--ja-gold:#ffb45e;--ja-edge:#8b6546;--ja-glass:rgba(
 
 def section(title):
     st.markdown(f'<div class="ja-section">{html.escape(title)}</div>',unsafe_allow_html=True)
+
+st.markdown('<style>.ja-brand{display:flex;align-items:center;gap:.24em;background:none!important;color:#fff!important;}.ja-brand-text{background:linear-gradient(#fff 10%,#dce5ec 35%,#8294a5 49%,#f8fafc 54%,#b5c2cf 80%,#f6b16b);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;}.ja-cross{width:.72em;height:.88em;flex:none;filter:drop-shadow(0 0 5px #ff862c88);}@media(max-width:600px){.ja-brand{font-size:clamp(24px,7.8vw,36px)!important;}}</style>',unsafe_allow_html=True)
 
 def esc(v): return html.escape(str(v))
 def tile(icon,label,value,detail=''):
@@ -56,7 +58,7 @@ if 'db_client' not in st.session_state:
     st.session_state.db_client=create_client(st.secrets['supabase']['url'],st.secrets['supabase']['key'])
 db=st.session_state.db_client
 if not st.session_state.get('signed_in'):
-    st.markdown('<div class="ja-brand">✝ JACKED ATHLETE</div><div class="ja-kicker">CHRIST FIRST / ARMOR OF GOD</div>',unsafe_allow_html=True)
+    st.markdown('<div class="ja-brand"><svg class="ja-cross" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 48" aria-hidden="true"><path d="M15 2H25V15H38V25H25V46H15V25H2V15H15Z" fill="#ffb36b" stroke="#fff0d5" stroke-width="1.5"/></svg><span class="ja-brand-text">JACKED ATHLETE</span></div><div class="ja-kicker">CHRIST FIRST / ARMOR OF GOD</div>',unsafe_allow_html=True)
     hero('CHRIST FIRST • TRAINING HQ','JACKED ATHLETE','Faith. Discipline. Relentless execution.')
     with st.form('login'):
         email=st.text_input('Email')
@@ -188,7 +190,7 @@ def garmin_dashboard():
     else: st.info('No recent activities returned.')
     st.caption('Distance and duration conversions assume meters and seconds; compare against Garmin Connect. Missing measurements are not zero. Recent activities are independent of the report date. Garmin data is held in this session only; manual logs remain separate.')
 
-st.markdown('<div class="ja-brand">✝ JACKED ATHLETE</div><div class="ja-kicker">CHRIST FIRST / TRAINING HQ · V4</div>',unsafe_allow_html=True)
+st.markdown('<div class="ja-brand"><svg class="ja-cross" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 48" aria-hidden="true"><path d="M15 2H25V15H38V25H25V46H15V25H2V15H15Z" fill="#ffb36b" stroke="#fff0d5" stroke-width="1.5"/></svg><span class="ja-brand-text">JACKED ATHLETE</span></div><div class="ja-kicker">CHRIST FIRST / TRAINING HQ · V4</div>',unsafe_allow_html=True)
 pages=['Dashboard','Lift','Running','Mobility & recovery','Faith','Strength records','Program guide','Garmin','Export']
 if 'page' not in st.session_state: st.session_state.page='Dashboard'
 # Native controls remain usable on mobile and require no new dependency.
