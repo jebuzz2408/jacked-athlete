@@ -11,6 +11,19 @@ st.set_page_config(page_title='Jacked Athlete | Christ First',page_icon='✝️'
 
 st.markdown('<style>\n.stApp{background:#0b1017;color:#f5f5f5} [data-testid="stHeader"]{background:#0b1017e8} [data-testid="stSidebar"]{background:#131e2a} .block-container{max-width:1000px;padding-top:3.5rem;padding-bottom:4rem} h1,h2,h3{letter-spacing:.025em;color:#f5f5f5} [data-testid="stMetric"]{background:#172330;border:1px solid #304153;border-left:4px solid #ff862c;padding:14px;border-radius:14px} .stButton button,.stFormSubmitButton button,.stDownloadButton button{border-radius:12px;min-height:46px;font-weight:700} .stButton button[kind="primary"],.stFormSubmitButton button{background:#ff862c;color:#101010;border:0} [data-testid="stForm"]{background:#131e2a;border:1px solid #304153;border-radius:16px;padding:16px} .ja-hero{background-size:cover;background-position:center;min-height:220px;border-radius:18px;padding:24px;display:flex;flex-direction:column;justify-content:center;border:1px solid #304153} .ja-kicker{color:#ff862c;font-size:12px;font-weight:800;letter-spacing:2px} .ja-title{font-size:clamp(24px,5vw,42px);font-weight:900;line-height:1.1;max-width:65%;color:white} .ja-sub{color:#d6e2ef;font-size:14px;max-width:65%} .ja-brand{font-size:25px;font-weight:900;line-height:1.1;color:white} .ja-card{background:#172330;border:1px solid #304153;border-radius:14px;padding:16px;margin:8px 0} [data-testid="stExpander"]{border:1px solid #304153;border-radius:12px} @media(max-width:600px){.block-container{padding-left:1rem;padding-right:1rem}.ja-hero{min-height:190px;padding:16px;background-position:65% center}.ja-title{max-width:70%}}\n</style>',unsafe_allow_html=True)
 st.markdown('<style>[data-testid="stRadio"] label p,[data-testid="stWidgetLabel"] p,[data-testid="stMetricLabel"] p,[data-testid="stMetricValue"]{color:#f5f5f5!important}</style>',unsafe_allow_html=True)
+st.markdown('<style>\n.stApp {background:radial-gradient(ellipse at 85% 0%,#182a3a 0%,#0b1017 48%);color:#f5f5f5} .block-container{max-width:1150px;padding-top:3rem} .ja-hero{min-height:280px;box-shadow:0 16px 40px #0005;margin-bottom:18px} .ja-title{letter-spacing:-1px} .ja-brand{font-size:32px;letter-spacing:-1px} .ja-card,[data-testid="stMetric"]{background:linear-gradient(135deg,#203141,#111b27);box-shadow:0 8px 24px #0003;border-radius:18px;padding:20px} [data-testid="stMetricValue"]{font-weight:800} [data-testid="stRadio"] [role="radiogroup"]{gap:8px;flex-wrap:wrap;padding:10px 0} [data-testid="stRadio"] label{background:#172330;border:1px solid #344657;border-radius:12px;padding:9px 12px} [data-testid="stRadio"] label:has(input:checked){border-color:#ff862c;background:#483020} [data-testid="stRadio"] label p{font-weight:700} .stButton button:hover{border-color:#ff862c;color:#ff862c} .ja-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0 24px} .ja-tile{background:linear-gradient(145deg,#223445,#111b27);border:1px solid #35485a;border-radius:18px;padding:18px;min-width:0;box-shadow:0 8px 20px #0004} .ja-icon{font-size:24px;color:#ff862c} .ja-label{color:#b6c7d8;font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase;margin-top:8px} .ja-value{color:white;font-size:clamp(22px,4vw,36px);font-weight:850;line-height:1.2;margin:8px 0;overflow-wrap:anywhere} .ja-detail{color:#aebed0;font-size:12px} .ja-activity{background:linear-gradient(110deg,#1b2a39,#121c28);border:1px solid #304153;border-radius:16px;padding:16px;margin:10px 0} .ja-activity h3{margin:4px 0 12px;font-size:18px} .ja-mini{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px} .ja-mini b{display:block;color:#fff;font-size:20px} .ja-track{background:#293746;border-radius:10px;height:9px;overflow:hidden;margin:8px 0 14px} .ja-fill{height:100%;border-radius:10px} .ja-ring{width:100px;height:100px;border-radius:50%;display:grid;place-items:center;margin:8px auto;background:conic-gradient(#ff862c var(--pct),#304153 0)} .ja-ring span{background:#172330;border-radius:50%;width:80px;height:80px;display:grid;place-items:center;color:white;font-weight:800;font-size:20px} @media(max-width:600px){.ja-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.ja-tile{padding:12px}.ja-hero{min-height:220px}.ja-brand{font-size:26px}.ja-mini b{font-size:17px}[data-testid="stRadio"] label{padding:6px 8px}}\n</style>',unsafe_allow_html=True)
+def esc(v): return html.escape(str(v))
+def tile(icon,label,value,detail=''):
+    return f'<div class="ja-tile"><div class="ja-icon">{esc(icon)}</div><div class="ja-label">{esc(label)}</div><div class="ja-value">{esc(value)}</div><div class="ja-detail">{esc(detail)}</div></div>'
+def tiles(items):
+    st.markdown('<div class="ja-grid">'+''.join(tile(*x) for x in items)+'</div>',unsafe_allow_html=True)
+def ring(label,n,total):
+    pct=max(0,min(100,100*n/total))
+    return f'<div class="ja-tile"><div class="ja-label">{esc(label)}</div><div class="ja-ring" style="--pct:{pct:.2f}%"><span>{n}/{total}</span></div><div class="ja-detail">{pct:.0f}% complete</div></div>'
+def pace_text(v):
+    if v is None: return '—'
+    sec=round(v*60)
+    return f'{sec//60}:{sec%60:02d}'
 def hero(kicker, title, subtitle):
     image=ROOT/'athlete.png'
     bg=base64.b64encode(image.read_bytes()).decode() if image.exists() else ''
@@ -68,7 +81,7 @@ def garmin_dashboard():
     import requests
     from datetime import timedelta, datetime
     from zoneinfo import ZoneInfo
-    st.subheader('Garmin Performance')
+    hero('GARMIN / PERFORMANCE INTELLIGENCE','KNOW YOUR ENGINE.','Recovery, endurance and training activity.')
     # A personal API key belongs to one Garmin account, not every app user.
     owner = str(st.secrets['garmin'].get('owner_email','')).strip().lower()
     if not owner or (user.email or '').lower() != owner:
@@ -116,10 +129,14 @@ def garmin_dashboard():
     vo=data.get('VO2 Max'); candidates=[obj(obj(x).get('generic')) for x in vo] if isinstance(vo,list) else []
     candidates=[x for x in candidates if num(x.get('vo2MaxValue')) is not None]; latest=max(candidates,key=lambda x:x.get('calendarDate') or '',default={})
     seconds=num(sleep.get('sleepTimeSeconds'))
-    a,b=st.columns(2); a.metric('Sleep',f'{seconds/3600:.1f} h' if seconds is not None else 'Unavailable'); b.metric('Resting HR',fmt(hr.get('restingHeartRate'),' bpm'))
-    a,b=st.columns(2); a.metric('Last night HRV',fmt(hrv.get('lastNightAvg'),' ms')); b.metric('7-day HRV',fmt(hrv.get('weeklyAvg'),' ms'))
-    a,b=st.columns(2); a.metric('Body Battery charged',fmt(battery.get('charged'))); b.metric('Body Battery drained',fmt(battery.get('drained')))
-    st.metric('VO2 Max',fmt(latest.get('vo2MaxValue'))); st.caption('VO2 Max date: '+str(latest.get('calendarDate') or 'Unavailable'))
+    tiles([
+        ('☾','Sleep',f'{seconds/3600:.1f} h' if seconds is not None else 'No data','Reported sleep duration'),
+        ('♥','Resting HR',fmt(hr.get('restingHeartRate'),' bpm'),'Daily measurement'),
+        ('∿','Last night HRV',fmt(hrv.get('lastNightAvg'),' ms'),'Overnight measurement'),
+        ('∿','7-day HRV',fmt(hrv.get('weeklyAvg'),' ms'),'Rolling average'),
+        ('＋','Energy charged',fmt(battery.get('charged')),'Body Battery points'),
+        ('−','Energy drained',fmt(battery.get('drained')),'Body Battery points'),
+        ('↗','VO₂ Max',fmt(latest.get('vo2MaxValue')),'Recorded '+str(latest.get('calendarDate') or '—'))])
     st.subheader('Recent Garmin activities')
     activities=data.get('Activities'); activities=activities if isinstance(activities,list) else []
     rows=[]
@@ -129,11 +146,24 @@ def garmin_dashboard():
         pace=duration/60/miles if duration is not None and miles and 'running' in kind else None
         rows.append({'Date':x.get('startTimeLocal'),'Activity':x.get('activityName'),'Type':kind,'Miles':round(miles,2) if miles is not None else None,'Minutes':round(duration/60,1) if duration is not None else None,'Pace min/mi':round(pace,2) if pace is not None else None,'Avg HR':x.get('averageHR'),'Sets':x.get('totalSets'),'Reps':x.get('totalReps')})
     if rows:
-        st.dataframe(rows,use_container_width=True)
+        for row in rows[:8]:
+            running='running' in row['Type']
+            stats=[('Miles',row['Miles']),('Pace / mi',pace_text(row['Pace min/mi'])),('Avg BPM',row['Avg HR'])] if running else [('Minutes',row['Minutes']),('Sets',row['Sets']),('Reps',row['Reps'])]
+            mini=''.join(f'<div class="ja-detail">{esc(k)}<b>{esc(v if v is not None else "—")}</b></div>' for k,v in stats)
+            st.markdown(f'<div class="ja-activity"><div class="ja-kicker">{esc(row["Date"])} · {esc(row["Type"].replace("_"," "))}</div><h3>{esc(row["Activity"])}</h3><div class="ja-mini">{mini}</div></div>',unsafe_allow_html=True)
+        with st.expander('All synced activities'):
+            st.dataframe(rows,use_container_width=True)
         i=st.selectbox('Activity details',range(len(rows)),format_func=lambda i:f"{rows[i]['Date']} — {rows[i]['Activity']}")
         x=obj(activities[i]); zones=[num(x.get(f'hrTimeInZone_{j}')) for j in range(1,6)]
         if any(v is not None for v in zones):
-            st.write('Heart rate zones (reported values)'); st.bar_chart({f'Zone {j+1}':[v] for j,v in enumerate(zones) if v is not None})
+            st.subheader('Heart rate zones')
+            total=sum(max(0,v) for v in zones if v is not None)
+            for j,v in enumerate(zones):
+                pct=100*max(0,v)/total if total and v is not None else 0
+                color=['#8196ac','#56b8fa','#53d6a0','#ffad54','#ff6464'][j]
+                label=f'{v/60:.1f} min · {pct:.0f}%' if v is not None else 'No data'
+                st.markdown(f'<div class="ja-detail">ZONE {j+1} · {esc(label)}</div><div class="ja-track"><div class="ja-fill" style="width:{pct:.2f}%;background:{color}"></div></div>',unsafe_allow_html=True)
+            st.caption('Zone durations assume seconds; percentages use the sum of reported zones.')
     else: st.info('No recent activities returned.')
     st.caption('Distance and duration conversions assume meters and seconds; compare against Garmin Connect. Missing measurements are not zero. Recent activities are independent of the report date. Garmin data is held in this session only; manual logs remain separate.')
 
@@ -141,15 +171,14 @@ st.markdown('<div class="ja-brand">JACKED ATHLETE</div><div class="ja-kicker">CH
 pages=['Dashboard','Lift','Running','Mobility & recovery','Faith','Strength records','Program guide','Garmin','Export']
 if 'page' not in st.session_state: st.session_state.page='Dashboard'
 # Native controls remain usable on mobile and require no new dependency.
-nav=st.radio('Navigation',pages,format_func=lambda x:{'Dashboard':'Home','Lift':'Train','Running':'Run','Mobility & recovery':'Recover','Strength records':'Stats','Program guide':'Guide'}.get(x,x),horizontal=True,key='page',label_visibility='collapsed')
+nav=st.radio('Navigation',pages,format_func=lambda x:{'Dashboard':'⌂ Home','Lift':'▣ Train','Running':'↗ Run','Mobility & recovery':'♥ Recover','Faith':'✝ Faith','Strength records':'▥ Stats','Program guide':'≡ Guide','Garmin':'◉ Garmin','Export':'↓ Export'}.get(x,x),horizontal=True,key='page',label_visibility='collapsed')
 week=st.sidebar.slider('Training week',1,12,1)
 sessions=[s for s in P['sessions'] if s['week']==week]
 if nav=='Dashboard':
     hero(f"WEEK {week:02d} / {sessions[0]['phase']}", 'BUILT WITH PURPOSE.', 'Faith. Discipline. Relentless execution.')
     completed=read('workouts','week,day',{'done':True})
     done=len(completed); wd=sum(r['week']==week for r in completed)
-    a,b=st.columns(2); a.metric('Training progress',f'{done}/60'); b.metric('This week',f'{wd}/5')
-    st.progress(min(1.0,done/60))
+    st.markdown('<div class="ja-grid">'+ring('Training progress',done,60)+ring('This week',wd,5)+tile('↗','5K mission','25:00','Target finish time')+'</div>',unsafe_allow_html=True)
     finished={r['day'] for r in completed if r['week']==week}
     pending=next((s for s in sessions if s['day'] not in finished),None)
     if pending:
@@ -175,7 +204,7 @@ elif nav=='Lift':
     options=[s['day'] for s in sessions]
     if st.session_state.get('lift_day') not in options: st.session_state.lift_day=options[0]
     day=st.selectbox('Session',options,key='lift_day'); s=next(s for s in sessions if s['day']==day)
-    st.subheader(day); st.write(s['description']); st.info(s['faith'])
+    hero(f'WEEK {week:02d} / TRAINING',day,'Execute every set with purpose.'); st.write(s['description']); st.info(s['faith'])
     old=read('workouts','date,done,logs,notes',{'week':week,'day':day}); old=tuple(old[0][k] for k in ['date','done','logs','notes']) if old else (str(date.today()),False,{},''); logs=old[2] or {}; key=f'{week}-{day}'
     labels={'CS':'Compound strength','CH':'Compound hypertrophy','IH':'Isolation hypertrophy','AP':'Athletic performance','MR':'Mobility / recovery'}
     with st.expander('Rest timer'):
@@ -192,20 +221,22 @@ elif nav=='Lift':
         write('workouts',dict(week=week,day=day,date=str(d),done=done,logs=new,notes=notes),'user_id,week,day'); st.success('Workout saved')
     st.write(s['notes'])
 elif nav=='Running':
-    st.subheader('Running log'); st.caption('Manual Garmin entry; no automatic synchronization.')
+    hero('ENDURANCE / ROAD TO SUB-25','BUILD YOUR ENGINE.','Running log and pace tracking.'); st.caption('Manual Garmin entry; no automatic synchronization.')
     with st.form('run'):
         d=st.date_input('Date'); miles=st.number_input('Miles',min_value=0.01,value=3.1); minutes=st.number_input('Elapsed minutes (decimal)',min_value=0.1,value=30.0); hr=st.number_input('Average HR (0 if unknown)',0,250,0); notes=st.text_area('Effort / notes'); save=st.form_submit_button('Save run')
     if save: write('runs',dict(date=str(d),miles=miles,minutes=minutes,hr=hr,notes=notes)); st.success('Run saved')
     st.dataframe([{'Date':d,'Miles':m,'Minutes':t,'Pace min/mi':round(t/m,2),'HR':h or None,'Notes':n} for d,m,t,h,n in [tuple(x[k] for k in ['date','miles','minutes','hr','notes']) for x in read('runs','date,miles,minutes,hr,notes',order='date')]],use_container_width=True)
 elif nav=='Mobility & recovery':
-    st.subheader('Daily 10-minute mobility'); d=st.date_input('Recovery date'); old=read('recovery','checks,notes',{'date':str(d)}); old=(old[0]['checks'],old[0]['notes']) if old else ([], ''); previous=old[0] or []; moves=['Ankle knee-to-wall / 1 min','90/90 hip switches / 2 min','Adductor rock-back / 1 min','Half-kneeling hip flexor / 1 min','Cat-cow / 1 min','Open book / 1 min','Wall slides / 1 min','Wrist circles / 1 min','Supported deep squat / 1 min']
+    hero('RECOVERY / DAILY MOBILITY','RESET. REBUILD.','Your daily ten-minute mobility mission.'); d=st.date_input('Recovery date'); old=read('recovery','checks,notes',{'date':str(d)}); old=(old[0]['checks'],old[0]['notes']) if old else ([], ''); previous=old[0] or []; moves=['Ankle knee-to-wall / 1 min','90/90 hip switches / 2 min','Adductor rock-back / 1 min','Half-kneeling hip flexor / 1 min','Cat-cow / 1 min','Open book / 1 min','Wall slides / 1 min','Wrist circles / 1 min','Supported deep squat / 1 min']
     with st.form('recovery-'+str(d)):
         checks=[m for m in moves if st.checkbox(m,m in previous)]; notes=st.text_area('Sleep, soreness, range of motion and reflection',old[1]); save=st.form_submit_button('Save recovery')
     if save: write('recovery',dict(date=str(d),checks=checks,notes=notes),'user_id,date'); st.success('Recovery saved')
     for p in P['recovery'][1:]: st.markdown(p.strip())
 elif nav=='Faith':
+    hero('CHRIST FIRST / FAITH','PURPOSE OVER PERFORMANCE.','Train with discipline. Walk in faith.')
     st.info(sessions[0]['faith']); st.markdown(P['recovery'][0].strip()); st.caption('Weekly reflection can be recorded in Mobility & recovery.')
 elif nav=='Strength records':
+    hero('STRENGTH / ROAD TO 405','EARN EVERY REP.','Bench. Squat. Deadlift.')
     st.caption('Starting performances: bench 365 × 2; squat 315 × 5; deadlift 385 × 2. Estimated maxes are not tested maxes.')
     with st.form('pr'):
         d=st.date_input('Date'); lift=st.selectbox('Lift',['Bench','Squat','Deadlift']); weight=st.number_input('Weight (lb)',min_value=1.0,value=135.0); reps=st.number_input('Reps',1,30,3); save=st.form_submit_button('Save lift')
