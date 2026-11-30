@@ -24,6 +24,11 @@ st.markdown("<style>"+'\n.stApp{background:#071019!important}.block-container{ma
 
 st.markdown('<style>\n.ja-hero{background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;backdrop-filter:none!important;}\n.ja-hero:before,.ja-hero:after{background:none!important;box-shadow:none!important;border:0!important;}\n.ja-hero .ja-sub,.ja-hero .ja-kicker{text-shadow:0 2px 6px #000,0 0 12px #000;}\n</style>',unsafe_allow_html=True)
 
+st.markdown('<style>\n:root{--ja-gold:#ffb45e;--ja-edge:#8b6546;--ja-glass:rgba(9,20,31,.88)}\n.stApp [data-testid="stForm"],.stApp [data-testid="stExpander"]{background:linear-gradient(135deg,rgba(30,47,63,.94),rgba(6,14,23,.92))!important;border:1px solid #526577!important;border-left:3px solid #ff963d!important;border-radius:12px!important;box-shadow:0 12px 28px #0008,inset 0 1px #ffffff18;padding:1.2rem!important;backdrop-filter:blur(12px)}\n.stApp [data-baseweb="input"],.stApp [data-baseweb="textarea"],.stApp [data-baseweb="select"]>div{background:#0b1723!important;border:1px solid #526779!important;border-radius:7px!important;color:#fff!important;box-shadow:inset 0 3px 9px #0006}\n.stApp input,.stApp textarea,.stApp [data-baseweb="select"] span,.stApp [data-baseweb="select"] svg{color:#f4f8ff!important;background-color:transparent!important;caret-color:#ffad60}\n.stApp input::placeholder,.stApp textarea::placeholder{color:#9daec0!important}\n.stApp [data-testid="stWidgetLabel"] p{font-weight:800!important;letter-spacing:.09em;text-transform:uppercase;color:#e0eaf4!important;font-size:.85rem!important}\n.stApp [data-testid="stNumberInput"] button,.stApp [data-testid="stTextInput"] button{background:#233548!important;color:white!important}\n.stApp [data-testid="stFormSubmitButton"] button,.stApp [data-testid="stDownloadButton"] button{width:100%;background:linear-gradient(120deg,#ffb36b,#ed751e)!important;color:#10151d!important;font-weight:900!important;text-transform:uppercase;letter-spacing:.12em;border:1px solid #ffd09b!important;box-shadow:0 4px #8e400c,0 0 18px #ff862c30!important}\n.stApp [data-testid="stFormSubmitButton"] button p,.stApp [data-testid="stDownloadButton"] button p{color:#10151d!important;font-weight:900!important}\n.stApp h2,.stApp h3{font-family:\'Barlow Condensed\',Impact,sans-serif!important;font-weight:900!important;text-transform:uppercase;letter-spacing:.06em!important;color:#f4f7fa!important;text-shadow:0 3px 5px #000}\n.ja-section{margin:1.3rem 0 .5rem;padding:12px 16px;border-left:3px solid #ff963d;border-bottom:1px solid #ff963d55;background:linear-gradient(90deg,#203447e8,#101b2877);box-shadow:0 5px 14px #0005;color:#fff;font:900 25px \'Barlow Condensed\',Impact,sans-serif;letter-spacing:.06em;text-transform:uppercase}\n.ja-exercise{display:flex;align-items:center;gap:16px;padding:18px 14px;margin-top:20px;background:linear-gradient(110deg,#2c4054,#101b28);border:1px solid #5d7183;border-left:4px solid #ff963d;border-radius:8px;box-shadow:0 7px 15px #0006}.ja-index{font:900 36px \'Barlow Condensed\',Impact,sans-serif;color:#ffad60}.ja-exercise h3{margin:0!important;padding:0!important}.ja-exercise small{color:#ffd0a0;font-weight:700;letter-spacing:.07em}.ja-exercise p{margin:4px 0!important;color:#dbe8f5!important}\n.ja-guide{background:linear-gradient(120deg,#1c2e40ee,#0b1521ee);border-left:3px solid #ff963d;border-radius:8px;padding:18px;margin:10px 0;white-space:pre-wrap;color:#e8eff8;line-height:1.65;box-shadow:0 7px 18px #0006}\n.stApp [data-testid="stAlert"]{border:1px solid #6c8295;border-left:3px solid #ffad60;background:#142637ee!important;border-radius:8px}.stApp [data-testid="stAlert"] p{color:#f0f5ff!important}\n.stApp [data-testid="stDataFrame"]{border:1px solid #64788b;border-radius:10px;overflow:hidden;box-shadow:0 9px 24px #0008}.stApp [data-testid="stCheckbox"]{padding:9px;background:#17283acc;border-bottom:1px solid #455b70;border-radius:5px}.stApp [data-testid="stCaptionContainer"] p{color:#d3dfeb!important;text-shadow:0 1px 4px #000}\n@media(prefers-reduced-motion:no-preference){.ja-exercise,.ja-section,.ja-guide{animation:jaEnter .45s ease-out both}.ja-exercise:hover{border-color:#ffad60;box-shadow:0 0 18px #ff862c28}}\n@media(max-width:600px){.stApp [data-testid="stForm"]{padding:.65rem!important}.ja-exercise{gap:9px;padding:12px 9px}.ja-section{font-size:21px}.ja-hero{min-height:180px!important}}\n</style>',unsafe_allow_html=True)
+
+def section(title):
+    st.markdown(f'<div class="ja-section">{html.escape(title)}</div>',unsafe_allow_html=True)
+
 def esc(v): return html.escape(str(v))
 def tile(icon,label,value,detail=''):
     return f'<div class="ja-tile"><div class="ja-icon">{esc(icon)}</div><div class="ja-label">{esc(label)}</div><div class="ja-value">{esc(value)}</div><div class="ja-detail">{esc(detail)}</div></div>'
@@ -153,7 +158,7 @@ def garmin_dashboard():
         ('＋','Energy charged',fmt(battery.get('charged')),'Body Battery points'),
         ('−','Energy drained',fmt(battery.get('drained')),'Body Battery points'),
         ('↗','VO₂ Max',fmt(latest.get('vo2MaxValue')),'Recorded '+str(latest.get('calendarDate') or '—'))])
-    st.subheader('Recent Garmin activities')
+    section('Activity intelligence / Recent missions')
     activities=data.get('Activities'); activities=activities if isinstance(activities,list) else []
     rows=[]
     for x in activities:
@@ -172,7 +177,7 @@ def garmin_dashboard():
         i=st.selectbox('Activity details',range(len(rows)),format_func=lambda i:f"{rows[i]['Date']} — {rows[i]['Activity']}")
         x=obj(activities[i]); zones=[num(x.get(f'hrTimeInZone_{j}')) for j in range(1,6)]
         if any(v is not None for v in zones):
-            st.subheader('Heart rate zones')
+            section('Heart rate zone analysis')
             total=sum(max(0,v) for v in zones if v is not None)
             for j,v in enumerate(zones):
                 pct=100*max(0,v)/total if total and v is not None else 0
@@ -187,8 +192,16 @@ st.markdown('<div class="ja-brand">✝ JACKED ATHLETE</div><div class="ja-kicker
 pages=['Dashboard','Lift','Running','Mobility & recovery','Faith','Strength records','Program guide','Garmin','Export']
 if 'page' not in st.session_state: st.session_state.page='Dashboard'
 # Native controls remain usable on mobile and require no new dependency.
-components.html('<button id="sound" style="background:#172330;color:#ffb46e;border:1px solid #b87940;border-radius:8px;padding:8px;font:bold 14px system-ui">Enable navigation sound</button><span id="status" style="color:#ddd;font:12px system-ui"></span><script>\nconst b=document.getElementById(\'sound\'), status=document.getElementById(\'status\');let ctx,enabled=false;function tone(){if(!enabled)return;try{ctx.resume();let t=ctx.currentTime;[330,660,990].forEach((f,i)=>{let o=ctx.createOscillator(),g=ctx.createGain();o.type=\'sine\';o.frequency.value=f;g.gain.setValueAtTime(0.0001,t);g.gain.exponentialRampToValueAtTime(.035/(i+1),t+.008);g.gain.exponentialRampToValueAtTime(.0001,t+.16);o.connect(g);g.connect(ctx.destination);o.start(t);o.stop(t+.17)})}catch(e){}}let doc;try{doc=parent.document}catch(e){}function handler(e){if(e.target.closest(\'[data-testid="stRadio"] label\'))tone()}b.onclick=()=>{if(!doc){status.textContent=\' Navigation audio unavailable in this browser.\';return}if(!ctx)ctx=new (window.AudioContext||window.webkitAudioContext)();enabled=!enabled;b.textContent=enabled?\'Mute navigation sound\':\'Enable navigation sound\';if(enabled){doc.addEventListener(\'click\',handler,true);tone()}else doc.removeEventListener(\'click\',handler,true)};window.addEventListener(\'pagehide\',()=>{if(doc)doc.removeEventListener(\'click\',handler,true);if(ctx)ctx.close()});</script>',height=48)
-nav=st.radio('Navigation',pages,format_func=lambda x:{'Dashboard':'⌂ Home','Lift':'▣ Train','Running':'↗ Run','Mobility & recovery':'♥ Recover','Faith':'✝ Faith','Strength records':'▥ Stats','Program guide':'≡ Guide','Garmin':'◉ Garmin','Export':'↓ Export'}.get(x,x),horizontal=True,key='page',label_visibility='collapsed')
+# Navigation and audio share one browser component, so audio is triggered directly by a tap.
+nav_component = components.declare_component('ja_navigation', path=str(ROOT / 'ja_navigation'))
+event = nav_component(page=st.session_state.page, key='ja_audio_nav', default=None)
+if isinstance(event, dict) and event.get('id') != st.session_state.get('ja_last_nav_event'):
+    st.session_state.ja_last_nav_event = event.get('id')
+    if event.get('page') in pages:
+        st.session_state.page = event['page']
+        st.rerun()
+nav = st.session_state.page
+
 week=st.sidebar.slider('Training week',1,12,1)
 sessions=[s for s in P['sessions'] if s['week']==week]
 if nav=='Dashboard':
@@ -231,21 +244,24 @@ elif nav=='Lift':
     with st.form('lift-'+key):
         d=st.date_input('Date',date.fromisoformat(old[0]),key='date-'+key); new={}
         for i,e in enumerate(s['exercises']):
-            st.markdown(f"**{e['exercise']}** · {labels[e['type']]}")
-            st.caption(f"{e['sets']} sets × {e['reps']} reps | Target: {e['target']}")
+            st.markdown(f'<div class="ja-exercise"><div class="ja-index">{i+1:02d}</div><div><small>{esc(labels[e["type"]])}</small><h3>{esc(e["exercise"])}</h3><p>{esc(e["sets"])} SETS × {esc(e["reps"])} REPS · TARGET {esc(e["target"])}</p></div></div>',unsafe_allow_html=True)
             new[str(i)]=st.text_area('Set log (weight × reps @ RPE)',str(logs.get(str(i),'') or ''),key=key+str(i),placeholder='Set 1: 300 × 4 @ 8\nSet 2: 300 × 4 @ 8',height=100)
         notes=st.text_area('Session notes',old[3] or '',key='notes-'+key); done=st.checkbox('Session completed',bool(old[1]),key='done-'+key); save=st.form_submit_button('Save workout')
     if save:
         write('workouts',dict(week=week,day=day,date=str(d),done=done,logs=new,notes=notes),'user_id,week,day'); st.success('Workout saved')
     st.write(s['notes'])
 elif nav=='Running':
-    hero('ENDURANCE / ROAD TO SUB-25','BUILD YOUR ENGINE.','Running log and pace tracking.'); st.caption('Manual Garmin entry; no automatic synchronization.')
+    hero('ENDURANCE / ROAD TO SUB-25','BUILD YOUR ENGINE.','Running log and pace tracking.'); st.caption('Manual run log. Imported Garmin activities are available in the Garmin tab.')
+    section('01 / Log your mission')
     with st.form('run'):
         d=st.date_input('Date'); miles=st.number_input('Miles',min_value=0.01,value=3.1); minutes=st.number_input('Elapsed minutes (decimal)',min_value=0.1,value=30.0); hr=st.number_input('Average HR (0 if unknown)',0,250,0); notes=st.text_area('Effort / notes'); save=st.form_submit_button('Save run')
     if save: write('runs',dict(date=str(d),miles=miles,minutes=minutes,hr=hr,notes=notes)); st.success('Run saved')
+    section('02 / Running history')
     st.dataframe([{'Date':d,'Miles':m,'Minutes':t,'Pace min/mi':round(t/m,2),'HR':h or None,'Notes':n} for d,m,t,h,n in [tuple(x[k] for k in ['date','miles','minutes','hr','notes']) for x in read('runs','date,miles,minutes,hr,notes',order='date')]],use_container_width=True)
 elif nav=='Mobility & recovery':
     hero('RECOVERY / DAILY MOBILITY','RESET. REBUILD.','Your daily ten-minute mobility mission.'); d=st.date_input('Recovery date'); old=read('recovery','checks,notes',{'date':str(d)}); old=(old[0]['checks'],old[0]['notes']) if old else ([], ''); previous=old[0] or []; moves=['Ankle knee-to-wall / 1 min','90/90 hip switches / 2 min','Adductor rock-back / 1 min','Half-kneeling hip flexor / 1 min','Cat-cow / 1 min','Open book / 1 min','Wall slides / 1 min','Wrist circles / 1 min','Supported deep squat / 1 min']
+    tiles([('✓','Mobility completed',f'{len(previous)}/{len(moves)}','Saved daily checklist'),('◷','Daily mission','10 MIN','Mobility and recovery')])
+    section('01 / Recovery protocol')
     with st.form('recovery-'+str(d)):
         checks=[m for m in moves if st.checkbox(m,m in previous)]; notes=st.text_area('Sleep, soreness, range of motion and reflection',old[1]); save=st.form_submit_button('Save recovery')
     if save: write('recovery',dict(date=str(d),checks=checks,notes=notes),'user_id,date'); st.success('Recovery saved')
@@ -253,23 +269,28 @@ elif nav=='Mobility & recovery':
 elif nav=='Faith':
     hero('CHRIST FIRST / FAITH','PURPOSE OVER PERFORMANCE.','Train with discipline. Walk in faith.')
     st.markdown('<div class="ja-armor"><div class="ja-kicker">EPHESIANS 6:10–18</div><h2>PUT ON THE ARMOR OF GOD</h2><p><b>Helmet of salvation</b> · v.17</p><p><b>Breastplate of righteousness</b> · v.14</p><p><b>Belt of truth</b> · v.14</p><p><b>Shield of faith</b> · v.16</p><p><b>Readiness from the gospel of peace</b> · v.15</p><p><b>Sword of the Spirit</b> · v.17</p><p><b>Prayer and perseverance</b> · v.18</p></div>',unsafe_allow_html=True)
-    st.info(sessions[0]['faith']); st.markdown(P['recovery'][0].strip()); st.caption('Weekly reflection can be recorded in Mobility & recovery.')
+    section('Weekly spiritual mission'); st.info(sessions[0]['faith']); st.markdown(P['recovery'][0].strip()); st.caption('Weekly reflection can be recorded in Mobility & recovery.')
 elif nav=='Strength records':
     hero('STRENGTH / ROAD TO 405','EARN EVERY REP.','Bench. Squat. Deadlift.')
     st.caption('Starting performances: bench 365 × 2; squat 315 × 5; deadlift 385 × 2. Estimated maxes are not tested maxes.')
+    section('01 / Record your strength')
     with st.form('pr'):
         d=st.date_input('Date'); lift=st.selectbox('Lift',['Bench','Squat','Deadlift']); weight=st.number_input('Weight (lb)',min_value=1.0,value=135.0); reps=st.number_input('Reps',1,30,3); save=st.form_submit_button('Save lift')
     if save: write('strength_records',dict(date=str(d),lift=lift,weight=weight,reps=reps)); st.success('Lift saved')
-    rows=[{'Date':d,'Lift':l,'Weight':w,'Reps':r,'Estimated 1RM':round(w*(1+r/30),1) if r>1 else w} for d,l,w,r in [tuple(x[k] for k in ['date','lift','weight','reps']) for x in reversed(read('strength_records','date,lift,weight,reps',order='date'))]]; st.dataframe(rows,use_container_width=True)
+    rows=[{'Date':d,'Lift':l,'Weight':w,'Reps':r,'Estimated 1RM':round(w*(1+r/30),1) if r>1 else w} for d,l,w,r in [tuple(x[k] for k in ['date','lift','weight','reps']) for x in reversed(read('strength_records','date,lift,weight,reps',order='date'))]]; section('02 / Strength history'); st.dataframe(rows,use_container_width=True)
     for l in ['Bench','Squat','Deadlift']:
         vals=[r['Estimated 1RM'] for r in rows if r['Lift']==l]; st.write(l)
         if vals: st.line_chart(vals)
 elif nav=='Garmin':
     garmin_dashboard()
 elif nav=='Program guide':
-    for p in P['overview']: st.markdown(p.strip())
+    hero('FIELD MANUAL / TRAINING DOCTRINE','MASTER YOUR CRAFT.','Your guide to purposeful training.')
+    for i,p in enumerate(P['overview'],1):
+        section(f'FIELD MANUAL / {i:02d}')
+        with st.container(border=True): st.markdown(p.strip())
 else:
-    st.write('Export your personal logs. Keep backups private.')
+    hero('DATA / PERSONAL ARCHIVE','OWN YOUR PROGRESS.','Export your personal logs. Keep backups private.')
+    section('Secure personal exports')
     for name, fields in {'workouts':'week,day,date,done,logs,notes','runs':'date,miles,minutes,hr,notes','recovery':'date,checks,notes','strength_records':'date,lift,weight,reps'}.items():
         out=io.StringIO()
         writer=csv.DictWriter(out,fieldnames=fields.split(','))
